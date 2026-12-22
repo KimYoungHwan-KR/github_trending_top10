@@ -58,6 +58,7 @@ def models():
             "url": f"{HUB}/{info['id']}",
             "kind": info.get("pipeline_tag"),
             "likes": info.get("likes"),
+            "created_at": info.get("createdAt"),
             "downloads": info.get("downloads"),
             "variants": 0 if m["id"] == info["id"] else 1,
         }
@@ -76,14 +77,41 @@ def spaces():
             "url": f"{HUB}/spaces/{s['id']}",
             "kind": None,  # the summary already names the app
             "likes": s.get("likes"),
+            "created_at": s.get("createdAt"),
             "description": " - ".join(x for x in (title, short) if x) or excerpt("spaces/" + s["id"]),
         })
     return entries
 
 
+def like_counts(kind, entries):
+    """Likes of many trending repositories, so that the next run can compare."""
+    found = {m["id"]: m.get("likes") or 0
+             for m in json.loads(get(f"{HUB}/api/{kind}?sort=trendingScore&limit=200"))}
+    found.update({e["repo"]: e["likes"] or 0 for e in entries})
+    return found
+
+
 def previous(date):
     older = sorted(p for p in DATA.glob("*.json") if p.stem < date)
-    return json.loads(older[-1].read_text(encoding="utf-8"))["lists"] if older else None
+    return json.loads(older[-1].read_text(encoding="utf-8")) if older else None
+
+
+def add_gains(lists, old):
+    """Set e["gained"]: likes added since the previous record, or None if unknown."""
+    if not old:
+        return
+    since = datetime.fromisoformat(old["captured_at"])
+    for kind, entries in lists.items():
+        before = {e["repo"]: e["likes"] or 0 for e in old["lists"][kind]}
+        before.update(old.get("like_counts", {}).get(kind, {}))
+        for e in entries:
+            created = e.get("created_at")
+            if e["repo"] in before:
+                e["gained"] = (e["likes"] or 0) - before[e["repo"]]
+            elif created and datetime.fromisoformat(created.replace("Z", "+00:00")) > since:
+                e["gained"] = e["likes"] or 0
+            else:
+                e["gained"] = None
 
 
 def plain(value):
@@ -95,10 +123,14 @@ def plain(value):
 def section(entries, old):
     seen = None if old is None else {e["repo"] for e in old}
     lines = []
+    # Most likes gained first. Unknown ones, and the first record, keep the trending order.
+    entries = sorted(entries, key=lambda e: (e.get("gained") is None, -(e.get("gained") or 0)))
     for rank, e in enumerate(entries, 1):
         flag = " 🆕" if seen is not None and e["repo"] not in seen else ""
         chips = [chip(e["kind"])] if e.get("kind") else []
         chips.append(chip(f"❤️ {e['likes'] or 0:,}"))
+        if e.get("gained") is not None:
+            chips.append(chip(f"🔥 {e['gained']:+,}"))
         if e.get("downloads") is not None:
             chips.append(chip(f"⬇️ {e['downloads']:,}"))
         if e.get("variants"):
@@ -109,6 +141,11 @@ def section(entries, old):
 
 
 def page(date, clock, lists, old, first_button):
+    if old:
+        rule = f"순위는 **직전 기록({old['date']}) 이후 늘어난 ❤️** 가 많은 순입니다."
+    else:
+        rule = "첫 기록이라 트렌딩 점수 순입니다. 다음 날부터 **늘어난 ❤️** 순으로 매깁니다."
+    old = old and old["lists"]
     return [
         *header(ICON, "Hugging Face Trending Top 10", date, clock, [
             badge("모델", "FF9D00", "#models", "huggingface"),
@@ -123,7 +160,7 @@ def page(date, clock, lists, old, first_button):
         "",
         "## 🤖 모델",
         "",
-        "순위는 Hugging Face **트렌딩 점수** 순입니다.",
+        rule,
         "",
         *section(lists["models"], old and old["models"]),
         "---",
@@ -132,7 +169,7 @@ def page(date, clock, lists, old, first_button):
         "",
         "## 🚀 Spaces",
         "",
-        "순위는 Hugging Face **트렌딩 점수** 순입니다.",
+        rule,
         "",
         *section(lists["spaces"], old and old["spaces"]),
     ]
@@ -156,14 +193,17 @@ def main():
     now = datetime.now(KST)
     date = (now - timedelta(hours=6)).date().isoformat()
     lists = {"models": models(), "spaces": spaces()}
+    counts = {kind: like_counts(kind, entries) for kind, entries in lists.items()}
     add_korean(lists["models"] + lists["spaces"])
     for e in lists["models"] + lists["spaces"]:
         e.pop("description", None)  # keep only the summary, not other people's text
     old = previous(date)
+    add_gains(lists, old)
     captured = now.isoformat(timespec="seconds")
     DATA.mkdir(exist_ok=True)
     out = DATA / f"{date}.json"
-    out.write_text(json.dumps({"date": date, "captured_at": captured, "lists": lists},
+    out.write_text(json.dumps({"date": date, "captured_at": captured, "lists": lists,
+                              "like_counts": counts},
                               ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     clock = captured[11:16]
     own = page(date, clock, lists, old, badge("GitHub", "24292f", "README.md", "github"))

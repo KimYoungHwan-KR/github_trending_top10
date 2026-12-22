@@ -179,6 +179,9 @@ def readme(data):
         "지난 기록은 [data](data) 폴더에 있습니다.",
         "",
     ]
+    site = "https://kimyounghwan-kr.github.io/github_trending_top10/"
+    # A visible address under the menu buttons of the first header.
+    lines[lines.index("</div>"):lines.index("</div>")] = [f"### 🔗 [탭으로 보기: {site}]({site})", ""]
     return "\n".join(lines)
 
 

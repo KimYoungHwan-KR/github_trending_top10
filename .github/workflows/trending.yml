@@ -17,10 +17,15 @@ jobs:
       - run: python3 collect.py
         env:
           CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+      - run: python3 hf_collect.py
+        continue-on-error: true # GitHub data is still committed if this step fails
+        env:
+          CLAUDE_CODE_OAUTH_TOKEN: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
       - name: Commit snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add data README.md
+          if [ -f huggingface.md ]; then git add data-hf huggingface.md; fi
           git diff --cached --quiet || git commit -m "data: trending snapshot"
           git push

@@ -1,6 +1,6 @@
 {
   "date": "2026-12-22",
-  "captured_at": "2026-12-22T11:45:16+09:00",
+  "captured_at": "2026-12-22T13:36:41+09:00",
   "source": "https://github.com/trending",
   "lists": {
     "daily": [
@@ -9,48 +9,48 @@
         "url": "https://github.com/sickn33/agentic-awesome-skills",
         "description": "3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
         "language": "Python",
-        "stars_total": 53502,
-        "forks_total": 7705,
+        "stars_total": 53596,
+        "forks_total": 7718,
         "stars_period": 753,
-        "description_ko": "Claude Code, Codex, Cursor, Gemini CLI 같은 AI 에이전트가 사용할 수 있는 3,899개 이상의 재사용 가능한 스킬 모음입니다. 로컬 카탈로그 탐색, 에이전트 기반 선택, 계획 미리보기 기능과 CLI, MCP, 플러그인을 제공합니다."
+        "description_ko": "Claude Code, Codex, Cursor, Gemini CLI 같은 AI 에이전트가 쓸 수 있는 3,899개 이상의 재사용 가능한 스킬을 모아 둔 프로젝트입니다. 로컬 카탈로그 검색, 계획 미리보기, CLI·MCP·플러그인 기능을 제공합니다."
       },
       {
         "repo": "Leonxlnx/cinetic",
         "url": "https://github.com/Leonxlnx/cinetic",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
-        "stars_total": 9067,
-        "forks_total": 581,
+        "stars_total": 9219,
+        "forks_total": 590,
         "stars_period": 1926,
-        "description_ko": "코딩 에이전트의 지시에 따라 코드로 시네마틱 런칭 영상과 모션 디자인을 만드는 프로젝트입니다."
+        "description_ko": "코드로 시네마틱 런칭 영상과 모션 디자인을 만드는 프로젝트이며, 코딩 에이전트가 연출을 맡습니다."
       },
       {
         "repo": "google/GNM",
         "url": "https://github.com/google/GNM",
         "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
         "language": "Python",
-        "stars_total": 6869,
-        "forks_total": 601,
+        "stars_total": 7034,
+        "forks_total": 619,
         "stars_period": 1839,
-        "description_ko": "매개변수 기반의 사람 모델과 인식 스택으로 이루어진 오픈 생태계이며, 첫 번째 구성 요소는 GNM Head입니다."
+        "description_ko": "매개변수로 조절 가능한 인체 모델과 인지 스택을 제공하는 오픈 생태계로, 첫 번째 모델은 GNM Head입니다."
       },
       {
         "repo": "openhackai/OpenHack",
         "url": "https://github.com/openhackai/OpenHack",
         "description": "The #1 Open Source Pentest Harness",
         "language": "TypeScript",
-        "stars_total": 4177,
-        "forks_total": 672,
+        "stars_total": 4258,
+        "forks_total": 690,
         "stars_period": 1134,
-        "description_ko": "#1 오픈소스 펜테스트 하네스입니다."
+        "description_ko": "오픈소스 침투 테스트(펜테스트) 하네스로, 보안 점검을 자동화하는 도구입니다."
       },
       {
         "repo": "debpalash/VoiceStudio",
         "url": "https://github.com/debpalash/VoiceStudio",
         "description": "VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
         "language": "Python",
-        "stars_total": 133279,
-        "forks_total": 14982,
+        "stars_total": 133424,
+        "forks_total": 14990,
         "stars_period": 1640,
         "description_ko": "완전히 로컬에서 동작하는 오픈소스 ElevenLabs 대안으로, 음성 복제, 음성 디자인, 영상 더빙, 받아쓰기, 전사, 오디오북 제작을 646개 언어로 지원합니다."
       },
@@ -59,50 +59,50 @@
         "url": "https://github.com/fastrepl/anarlog",
         "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
         "language": "Rust",
-        "stars_total": 12625,
-        "forks_total": 974,
+        "stars_total": 12692,
+        "forks_total": 979,
         "stars_period": 793,
-        "description_ko": "사용자 기기에서 로컬로 동작하는 AI 메모 앱으로, 비공개 회의 내용을 봇 없이 기록합니다. 데이터는 로컬 SQLite에 저장되며, Granola의 대안으로 Rust/GPUI 기반으로 만들어졌습니다."
+        "description_ko": "프라이버시를 중시하는 오픈소스 AI 메모 앱으로, 봇 없이 회의 내용을 로컬 SQLite에 저장합니다. 사용자가 직접 API 키를 가져와 쓰는 방식(BYOK)이며, Granola의 네이티브 Rust/GPUI 대안입니다."
       },
       {
         "repo": "HKUDS/Vibe-Trading",
         "url": "https://github.com/HKUDS/Vibe-Trading",
         "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
         "language": "Python",
-        "stars_total": 41780,
-        "forks_total": 6705,
+        "stars_total": 41850,
+        "forks_total": 6710,
         "stars_period": 311,
-        "description_ko": "개인용 트레이딩 에이전트라는 설명이 있는 프로젝트입니다. 자세한 기능은 설명에 나와 있지 않습니다."
+        "description_ko": "개인용 트레이딩 에이전트인 'Vibe-Trading'이라는 프로젝트입니다. 설명이 짧아 구체적인 기능은 알 수 없습니다."
       },
       {
         "repo": "NVIDIA/garak",
         "url": "https://github.com/NVIDIA/garak",
         "description": "the LLM vulnerability scanner",
         "language": "Python",
-        "stars_total": 11970,
-        "forks_total": 1833,
+        "stars_total": 12032,
+        "forks_total": 1839,
         "stars_period": 678,
-        "description_ko": "LLM의 취약점을 점검하는 스캐너 도구입니다."
+        "description_ko": "LLM(대규모 언어 모델)의 취약점을 점검하는 스캐너 도구입니다."
       },
       {
         "repo": "scenario-labs/skills",
         "url": "https://github.com/scenario-labs/skills",
         "description": "Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.",
         "language": "Python",
-        "stars_total": 5741,
-        "forks_total": 544,
+        "stars_total": 5789,
+        "forks_total": 546,
         "stars_period": 115,
-        "description_ko": "여러 AI 에이전트에서 이미지, 영상, 오디오, 3D 콘텐츠를 만들 수 있게 해주는 스킬 모음입니다. 적합한 모델 선택, 비용 사전 확인, 캐릭터와 브랜드 일관성 유지를 돕고, Blender, Maya, ZBrush, Unreal, Unity 같은 3D 도구를 다루는 전문 팀 스킬도 포함합니다."
+        "description_ko": "AI 에이전트가 이미지, 영상, 오디오, 3D 콘텐츠를 실무 수준으로 만들 수 있게 돕는 스킬 모음입니다. 적합한 모델을 고르고, 비용을 미리 계산하며, Scenario MCP로 캐릭터와 브랜드 일관성을 유지합니다. 또한 Blender, Maya, ZBrush, Unreal, Unity를 다루는 전문 팀 기능도 포함합니다."
       },
       {
         "repo": "affaan-m/ECC",
         "url": "https://github.com/affaan-m/ECC",
         "description": "The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.",
         "language": "JavaScript",
-        "stars_total": 326363,
-        "forks_total": 47661,
+        "stars_total": 326401,
+        "forks_total": 47664,
         "stars_period": 616,
-        "description_ko": "Claude Code, Codex, Opencode, Cursor 등 여러 에이전트 도구에서 쓰는 에이전트 하네스 성능 최적화 시스템입니다. 스킬, 인스팅트, 메모리, 보안 기능과 리서치 우선 개발 방식을 제공합니다."
+        "description_ko": "Claude Code, Codex, Opencode, Cursor 등 여러 AI 코딩 도구에서 에이전트의 성능을 최적화하는 시스템입니다. 스킬, 메모리, 보안 기능과 리서치 중심 개발 방식을 제공합니다."
       }
     ],
     "weekly": [
@@ -111,58 +111,58 @@
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars_total": 21970,
-        "forks_total": 3699,
+        "stars_total": 22016,
+        "forks_total": 3709,
         "stars_period": 8514,
-        "description_ko": "red team을 위한 자율 해킹 에이전트 도구입니다. 사람의 개입 없이 공격 시나리오를 스스로 수행하는 것을 목표로 합니다."
+        "description_ko": "레드팀을 위해 스스로 동작하는 해킹 에이전트입니다."
       },
       {
         "repo": "Leonxlnx/cinetic",
         "url": "https://github.com/Leonxlnx/cinetic",
         "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
         "language": "TypeScript",
-        "stars_total": 9067,
-        "forks_total": 581,
+        "stars_total": 9219,
+        "forks_total": 590,
         "stars_period": 6203,
-        "description_ko": "코딩 에이전트의 지시에 따라 코드로 시네마틱 런칭 영상과 모션 디자인을 만드는 프로젝트입니다."
+        "description_ko": "코드로 시네마틱 런칭 영상과 모션 디자인을 만드는 프로젝트이며, 코딩 에이전트가 연출을 맡습니다."
       },
       {
         "repo": "openai/plugins",
         "url": "https://github.com/openai/plugins",
         "description": "OpenAI Plugins",
         "language": "JavaScript",
-        "stars_total": 12640,
-        "forks_total": 1482,
+        "stars_total": 12650,
+        "forks_total": 1483,
         "stars_period": 3891,
-        "description_ko": "OpenAI 플러그인을 모아 둔 저장소입니다."
+        "description_ko": "OpenAI 플러그인을 모아둔 저장소입니다."
       },
       {
         "repo": "shanraisshan/claude-code-best-practice",
         "url": "https://github.com/shanraisshan/claude-code-best-practice",
         "description": "from vibe coding to agentic engineering - practice makes claude perfect",
         "language": "HTML",
-        "stars_total": 74867,
-        "forks_total": 7245,
+        "stars_total": 74895,
+        "forks_total": 7247,
         "stars_period": 4857,
-        "description_ko": "바이브 코딩에서 에이전트 기반 엔지니어링으로 넘어가는 모범 사례를 정리한 자료입니다."
+        "description_ko": "바이브 코딩에서 에이전트 기반 엔지니어링으로 넘어가는 과정에서 Claude를 잘 활용하기 위한 모범 사례를 다룹니다."
       },
       {
         "repo": "twobirdsfly/Hentai-Park",
         "url": "https://github.com/twobirdsfly/Hentai-Park",
         "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
         "language": "TypeScript",
-        "stars_total": 23731,
-        "forks_total": 2331,
+        "stars_total": 23805,
+        "forks_total": 2336,
         "stars_period": 9060,
-        "description_ko": "이미지, 영상, ASMR, 소설, 게임 자료를 한곳에서 검색·열람·재생·다운로드할 수 있는 크로스 플랫폼 성인 콘텐츠 클라이언트입니다."
+        "description_ko": "이미지, 영상, ASMR, 소설, 게임 자료를 한곳에서 검색하고 재생·열람·다운로드할 수 있는 크로스 플랫폼 성인 콘텐츠 클라이언트입니다. 구독 추적과 개인정보 보호 기능도 포함합니다."
       },
       {
         "repo": "Ray-lea/Argus",
         "url": "https://github.com/Ray-lea/Argus",
         "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
         "language": "Rust",
-        "stars_total": 31250,
-        "forks_total": 1037,
+        "stars_total": 31432,
+        "forks_total": 1047,
         "stars_period": 11237,
         "description_ko": "Rust와 GPUI Kit으로 만든 현대적인 Windows 작업 관리자입니다."
       },
@@ -171,8 +171,8 @@
         "url": "https://github.com/google-gemini/gemini-skills",
         "description": "Skills for the Gemini API, SDK and model/agent interactions",
         "language": "Python",
-        "stars_total": 7626,
-        "forks_total": 753,
+        "stars_total": 7641,
+        "forks_total": 756,
         "stars_period": 2247,
         "description_ko": "Gemini API, SDK, 그리고 모델/에이전트 상호작용을 위한 스킬(기능) 모음입니다."
       },
@@ -181,8 +181,8 @@
         "url": "https://github.com/deepseek-ai/3FS",
         "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
         "language": "C++",
-        "stars_total": 11672,
-        "forks_total": 1267,
+        "stars_total": 11725,
+        "forks_total": 1269,
         "stars_period": 830,
         "description_ko": "AI 학습과 추론 작업의 문제를 해결하기 위해 설계된 고성능 분산 파일 시스템입니다."
       },
@@ -191,20 +191,20 @@
         "url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars_total": 354728,
-        "forks_total": 30036,
+        "stars_total": 354797,
+        "forks_total": 30039,
         "stars_period": 7815,
-        "description_ko": "실무 엔지니어를 위한 스킬 모음으로, 개인 .agents 디렉터리에서 가져온 것입니다."
+        "description_ko": "실무 엔지니어를 위한 스킬 모음으로, 제작자의 .agents 디렉터리에서 직접 가져왔습니다."
       },
       {
         "repo": "magnitudedev/magnitude",
         "url": "https://github.com/magnitudedev/magnitude",
         "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
         "language": "Rust",
-        "stars_total": 23917,
-        "forks_total": 2003,
+        "stars_total": 23951,
+        "forks_total": 2005,
         "stars_period": 4335,
-        "description_ko": "GPU, RAM, SSD에 모델을 나눠 올려 일반 Mac과 PC에서도 실행할 수 있게 하는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 동작합니다."
+        "description_ko": "모델을 GPU, RAM, SSD에 나눠 실행해 일반 Mac과 PC에서도 구동할 수 있게 해주는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 동작합니다."
       }
     ]
   }

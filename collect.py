@@ -128,6 +128,8 @@ def chip(text):
 
 def section(entries, period):
     lines = []
+    # Ranked by stars added in the period; the data files keep the order of the trending page.
+    entries = sorted(entries, key=lambda e: e["stars_period"] or 0, reverse=True)
     for rank, e in enumerate(entries, 1):
         total = "-" if e["stars_total"] is None else f"{e['stars_total']:,}"
         gained = "-" if e["stars_period"] is None else f"+{e['stars_period']:,}"
@@ -157,12 +159,16 @@ def readme(data):
         "",
         "## 🔥 일간",
         "",
+        "순위는 트렌딩 Top 10 안에서 **오늘 추가된 스타**가 많은 순입니다.",
+        "",
         *section(data["lists"]["daily"], "오늘"),
         "---",
         "",
         '<a name="weekly"></a>',
         "",
         "## 📈 주간",
+        "",
+        "순위는 트렌딩 Top 10 안에서 **이번 주 추가된 스타**가 많은 순입니다.",
         "",
         *section(data["lists"]["weekly"], "이번 주"),
         "---",

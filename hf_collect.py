@@ -114,6 +114,22 @@ def section(entries, old):
     return lines
 
 
+def add_to_readme(lines):
+    """Put the Hugging Face lists below the GitHub lists that collect.py wrote."""
+    readme = Path("README.md")
+    page = readme.read_text(encoding="utf-8")
+    footer = "---\n\n지난 기록은 [data](data) 폴더에 있습니다."
+    if footer not in page:
+        print("::warning::README footer not found; Hugging Face lists were not added")
+        return
+    # Title of huggingface.md, then everything from the date line down (no second menu).
+    start = next(i for i, line in enumerate(lines) if line.endswith("KST)"))
+    block = "\n".join(["---", "", '<a name="hf"></a>', "", lines[0], "", *lines[start:-4]])
+    page = page.replace("(huggingface.md)", "(#hf)")
+    page = page.replace(footer, block + "\n" + footer.replace("폴더", "폴더와 [data-hf](data-hf) 폴더", 1))
+    readme.write_text(page, encoding="utf-8")
+
+
 def main():
     now = datetime.now(KST)
     date = (now - timedelta(hours=6)).date().isoformat()
@@ -145,7 +161,8 @@ def main():
         "---", "", "지난 기록은 [data-hf](data-hf) 폴더에 있습니다.", "",
     ]
     Path("huggingface.md").write_text("\n".join(lines), encoding="utf-8")
-    print(f"saved {out} and huggingface.md")
+    add_to_readme(lines)
+    print(f"saved {out}, huggingface.md and README.md")
 
 
 if __name__ == "__main__":

@@ -2,7 +2,7 @@ import html, json, re, urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from collect import KST, add_korean, badge, card, chip, header
+from collect import KST, add_korean, badge, card, chip, fold, header
 
 HUB = "https://huggingface.co"
 DATA = Path("data-hf")
@@ -156,22 +156,18 @@ def page(date, clock, lists, old, first_button):
         "",
         "---",
         "",
-        '<a name="models"></a>',
-        "",
-        "## 🤖 모델",
-        "",
+        *fold("models", "🤖 모델", [
         rule,
         "",
         *section(lists["models"], old and old["models"]),
+        ]),
         "---",
         "",
-        '<a name="spaces"></a>',
-        "",
-        "## 🚀 Spaces",
-        "",
+        *fold("spaces", "🚀 Spaces", [
         rule,
         "",
         *section(lists["spaces"], old and old["spaces"]),
+        ]),
     ]
 
 

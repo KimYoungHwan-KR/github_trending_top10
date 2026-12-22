@@ -122,6 +122,12 @@ def card(rank, e, chips):
             " ".join(chips), ""]
 
 
+def fold(anchor, title, body):
+    """A section that is closed until its title is clicked."""
+    return [f'<a name="{anchor}"></a>', "", "<details>", f"<summary><h2>{title} (눌러서 펼치기)</h2></summary>",
+            "", *body, "</details>", ""]
+
+
 def chip(text):
     return "<kbd>" + html.escape(text, quote=False) + "</kbd>"
 
@@ -155,22 +161,18 @@ def readme(data):
         ]),
         "---",
         "",
-        '<a name="daily"></a>',
-        "",
-        "## 🔥 일간",
-        "",
+        *fold("daily", "🔥 일간", [
         "순위는 트렌딩 Top 10 안에서 **오늘 추가된 스타**가 많은 순입니다.",
         "",
         *section(data["lists"]["daily"], "오늘"),
+        ]),
         "---",
         "",
-        '<a name="weekly"></a>',
-        "",
-        "## 📈 주간",
-        "",
+        *fold("weekly", "📈 주간", [
         "순위는 트렌딩 Top 10 안에서 **이번 주 추가된 스타**가 많은 순입니다.",
         "",
         *section(data["lists"]["weekly"], "이번 주"),
+        ]),
         "---",
         "",
         "지난 기록은 [data](data) 폴더에 있습니다.",

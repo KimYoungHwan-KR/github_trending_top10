@@ -4,9 +4,9 @@
 
 # <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.githubassets.com/favicons/favicon-dark.png"><img src="https://github.githubassets.com/favicons/favicon.png" width="28" alt=""></picture> GitHub Trending Top 10
 
-📅 **2026-12-22** 기준 · 🕙 수집 14:01 KST
+📅 **2026-12-22** 기준 · 🕙 수집 14:07 KST
 
-[![일간](https://img.shields.io/badge/%EC%9D%BC%EA%B0%84-2da44e?style=for-the-badge&logo=github&logoColor=white)](#daily) [![주간](https://img.shields.io/badge/%EC%A3%BC%EA%B0%84-0969da?style=for-the-badge&logo=github&logoColor=white)](#weekly) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](#hf)
+[![웹에서 탭으로 보기](https://img.shields.io/badge/%EC%9B%B9%EC%97%90%EC%84%9C%20%ED%83%AD%EC%9C%BC%EB%A1%9C%20%EB%B3%B4%EA%B8%B0-8250df?style=for-the-badge)](https://kimyounghwan-kr.github.io/github_trending_top10/) [![일간](https://img.shields.io/badge/%EC%9D%BC%EA%B0%84-2da44e?style=for-the-badge&logo=github&logoColor=white)](#daily) [![주간](https://img.shields.io/badge/%EC%A3%BC%EA%B0%84-0969da?style=for-the-badge&logo=github&logoColor=white)](#weekly) [![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)](#hf)
 
 </div>
 
@@ -21,61 +21,61 @@
 
 ### 🥇 [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
-> 코드로 시네마틱 런칭 영상과 모션 디자인을 만드는 도구이며, 코딩 에이전트가 연출을 맡습니다.
+> 코드로 시네마틱 런칭 영상과 모션 디자인을 만드는 프로젝트이며, 코딩 에이전트가 연출을 맡습니다.
 
-<kbd>TypeScript</kbd> <kbd>⭐ 9,244</kbd> <kbd>🔥 오늘 +1,926</kbd>
+<kbd>TypeScript</kbd> <kbd>⭐ 9,251</kbd> <kbd>🔥 오늘 +1,926</kbd>
 
 ### 🥈 [google/GNM](https://github.com/google/GNM)
 
-> 매개변수로 조절 가능한 인체 모델과 인식 스택을 제공하는 오픈 생태계로, 첫 번째 결과물은 GNM Head입니다.
+> 매개변수로 조절 가능한 인체 모델과 인지 스택을 다루는 오픈 생태계로, 첫 번째 결과물은 GNM Head입니다.
 
-<kbd>Python</kbd> <kbd>⭐ 7,073</kbd> <kbd>🔥 오늘 +1,839</kbd>
+<kbd>Python</kbd> <kbd>⭐ 7,076</kbd> <kbd>🔥 오늘 +1,839</kbd>
 
 ### 🥉 [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
 > 완전히 로컬에서 동작하는 오픈소스 ElevenLabs 대안으로, 음성 복제, 음성 디자인, 영상 더빙, 받아쓰기, 전사, 오디오북 제작을 646개 언어로 지원합니다.
 
-<kbd>Python</kbd> <kbd>⭐ 133,451</kbd> <kbd>🔥 오늘 +1,640</kbd>
+<kbd>Python</kbd> <kbd>⭐ 133,459</kbd> <kbd>🔥 오늘 +1,640</kbd>
 
 ### `04` [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
 
-> 1위 오픈소스 침투 테스트 하네스입니다.
+> 가장 많이 알려진 오픈소스 펜테스트 하네스(테스트 실행 도구)입니다.
 
-<kbd>TypeScript</kbd> <kbd>⭐ 4,275</kbd> <kbd>🔥 오늘 +1,134</kbd>
+<kbd>TypeScript</kbd> <kbd>⭐ 4,277</kbd> <kbd>🔥 오늘 +1,134</kbd>
 
 ### `05` [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
-> 개인 회의를 위한 오픈소스 로컬 우선 AI 메모장입니다. 봇 없이 로컬 SQLite를 사용하며, 자신의 API 키(BYOK)를 쓸 수 있는 Rust/GPUI 기반 Granola 대안입니다.
+> 개인 회의를 위한 오픈소스 로컬 우선 AI 메모장입니다. 봇 없이 로컬 SQLite에 저장되며, 사용자가 직접 API 키를 가져와 쓰는 방식(BYOK)을 지원하고 Granola의 네이티브 Rust/GPUI 대안입니다.
 
-<kbd>Rust</kbd> <kbd>⭐ 12,704</kbd> <kbd>🔥 오늘 +793</kbd>
+<kbd>Rust</kbd> <kbd>⭐ 12,705</kbd> <kbd>🔥 오늘 +793</kbd>
 
 ### `06` [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-> Claude Code, Codex, Cursor, Gemini CLI 같은 AI 에이전트가 쓸 수 있는 3,899개 이상의 재사용 가능한 스킬 모음입니다. 로컬 카탈로그 탐색, 계획 미리보기, CLI·MCP·플러그인 기능을 제공합니다.
+> Claude Code, Codex, Cursor, Gemini CLI 같은 AI 에이전트가 쓸 수 있는 재사용 가능한 스킬 3,899개 이상을 모아 둔 프로젝트입니다. 로컬 카탈로그 탐색, 에이전트 기반 선택, 계획 미리보기 기능을 CLI·MCP·플러그인 형태로 제공합니다.
 
-<kbd>Python</kbd> <kbd>⭐ 53,608</kbd> <kbd>🔥 오늘 +753</kbd>
+<kbd>Python</kbd> <kbd>⭐ 53,610</kbd> <kbd>🔥 오늘 +753</kbd>
 
 ### `07` [NVIDIA/garak](https://github.com/NVIDIA/garak)
 
-> LLM의 취약점을 점검하는 스캐너입니다.
+> LLM의 취약점을 점검하는 스캐너 도구입니다.
 
-<kbd>Python</kbd> <kbd>⭐ 12,045</kbd> <kbd>🔥 오늘 +678</kbd>
+<kbd>Python</kbd> <kbd>⭐ 12,047</kbd> <kbd>🔥 오늘 +678</kbd>
 
 ### `08` [affaan-m/ECC](https://github.com/affaan-m/ECC)
 
-> Claude Code, Codex, Opencode, Cursor 등 여러 AI 코딩 에이전트를 위한 성능 최적화 하네스 시스템입니다. 스킬, 인스팅트, 메모리, 보안 기능과 리서치 우선 개발 방식을 제공합니다.
+> 에이전트 하네스의 성능을 최적화하는 시스템입니다. Claude Code, Codex, Opencode, Cursor 등을 위한 스킬, 인스팅트, 메모리, 보안 기능과 리서치 우선 개발 방식을 제공합니다.
 
-<kbd>JavaScript</kbd> <kbd>⭐ 326,405</kbd> <kbd>🔥 오늘 +616</kbd>
+<kbd>JavaScript</kbd> <kbd>⭐ 326,407</kbd> <kbd>🔥 오늘 +616</kbd>
 
 ### `09` [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
-> 개인용 트레이딩 에이전트라는 소개가 있는 프로젝트입니다.
+> 나만의 트레이딩 에이전트라는 소개를 가진 프로젝트입니다. 설명만으로는 구체적인 기능을 알 수 없습니다.
 
-<kbd>Python</kbd> <kbd>⭐ 41,860</kbd> <kbd>🔥 오늘 +311</kbd>
+<kbd>Python</kbd> <kbd>⭐ 41,861</kbd> <kbd>🔥 오늘 +311</kbd>
 
 ### `10` [scenario-labs/skills](https://github.com/scenario-labs/skills)
 
-> AI 에이전트에서 이미지, 영상, 오디오, 3D 결과물을 바로 사용할 수 있게 만드는 스킬 모음입니다. 적합한 모델 선택, 비용 사전 확인, 캐릭터·브랜드 일관성 유지를 Scenario MCP로 지원하며, Blender, Maya, ZBrush, Unreal, Unity를 다루는 전문 팀 기능도 포함합니다.
+> AI 에이전트를 통해 이미지, 영상, 오디오, 3D를 실무에 쓸 수 있는 수준으로 만드는 스킬 모음입니다. 적합한 모델을 고르고, 비용을 미리 계산하며, Scenario MCP로 캐릭터와 브랜드를 일관되게 유지합니다. 또한 Blender, Maya, ZBrush, Unreal, Unity를 다루는 전문 팀 스킬도 포함합니다.
 
 <kbd>Python</kbd> <kbd>⭐ 5,797</kbd> <kbd>🔥 오늘 +115</kbd>
 
@@ -94,43 +94,43 @@
 
 > Rust와 GPUI Kit으로 만든 현대적인 Windows용 작업 관리자입니다.
 
-<kbd>Rust</kbd> <kbd>⭐ 31,471</kbd> <kbd>🔥 이번 주 +11,237</kbd>
+<kbd>Rust</kbd> <kbd>⭐ 31,482</kbd> <kbd>🔥 이번 주 +11,237</kbd>
 
 ### 🥈 [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
 
-> 이미지, 동영상, ASMR, 소설, 게임 자료를 한곳에서 검색하고 보고 내려받을 수 있는 성인 콘텐츠 크로스 플랫폼 클라이언트입니다. 순위표, 구독 추적, 오프라인 다운로드, 개인정보 보호 기능을 제공합니다.
+> 이미지, 동영상, ASMR, 소설, 게임 자료를 한곳에서 검색·열람·재생하고, 구독, 오프라인 다운로드, 개인정보 보호 기능을 제공하는 크로스 플랫폼 성인 콘텐츠 클라이언트입니다.
 
-<kbd>TypeScript</kbd> <kbd>⭐ 23,819</kbd> <kbd>🔥 이번 주 +9,060</kbd>
+<kbd>TypeScript</kbd> <kbd>⭐ 23,823</kbd> <kbd>🔥 이번 주 +9,060</kbd>
 
 ### 🥉 [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
 
-> 레드팀을 위한 자율형 해킹 에이전트입니다. 모의 침투 테스트 작업을 스스로 수행하도록 설계된 도구로 보입니다.
+> 레드팀을 위해 스스로 판단하며 공격 작업을 수행하는 자율 해킹 에이전트입니다.
 
-<kbd>Python</kbd> <kbd>⭐ 22,030</kbd> <kbd>🔥 이번 주 +8,514</kbd>
+<kbd>Python</kbd> <kbd>⭐ 22,033</kbd> <kbd>🔥 이번 주 +8,514</kbd>
 
 ### `04` [mattpocock/skills](https://github.com/mattpocock/skills)
 
-> 실무 엔지니어를 위한 스킬 모음으로, 저자의 .agents 디렉터리에서 가져온 것입니다.
+> 실무 엔지니어를 위한 스킬 모음으로, 저자의 .agents 디렉터리에서 그대로 가져온 것입니다.
 
-<kbd>Shell</kbd> <kbd>⭐ 354,812</kbd> <kbd>🔥 이번 주 +7,815</kbd>
+<kbd>Shell</kbd> <kbd>⭐ 354,814</kbd> <kbd>🔥 이번 주 +7,815</kbd>
 
 ### `05` [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
-> 코드로 시네마틱 런칭 영상과 모션 디자인을 만드는 도구이며, 코딩 에이전트가 연출을 맡습니다.
+> 코드로 시네마틱 런칭 영상과 모션 디자인을 만드는 프로젝트이며, 코딩 에이전트가 연출을 맡습니다.
 
-<kbd>TypeScript</kbd> <kbd>⭐ 9,246</kbd> <kbd>🔥 이번 주 +6,203</kbd>
+<kbd>TypeScript</kbd> <kbd>⭐ 9,251</kbd> <kbd>🔥 이번 주 +6,203</kbd>
 
 ### `06` [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
 
-> 바이브 코딩에서 에이전트 기반 엔지니어링으로 넘어가는 과정을 다루며, Claude를 잘 활용하기 위한 실천 방법을 소개합니다.
+> 바이브 코딩에서 에이전틱 엔지니어링으로 나아가기 위한 Claude 사용 모범 사례를 소개하는 프로젝트입니다.
 
-<kbd>HTML</kbd> <kbd>⭐ 74,901</kbd> <kbd>🔥 이번 주 +4,857</kbd>
+<kbd>HTML</kbd> <kbd>⭐ 74,902</kbd> <kbd>🔥 이번 주 +4,857</kbd>
 
 ### `07` [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
 
-> GPU, RAM, SSD에 모델을 나눠 올려 일반 Mac과 PC에서도 실행할 수 있게 해 주는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel 또는 CPU만으로도 동작합니다.
+> GPU, RAM, SSD에 모델을 나눠 실행해 일반 Mac과 PC에서도 모델을 돌릴 수 있게 해 주는 오픈소스 추론 엔진입니다. Apple Silicon, NVIDIA, AMD, Intel, CPU 환경을 지원합니다.
 
-<kbd>Rust</kbd> <kbd>⭐ 23,960</kbd> <kbd>🔥 이번 주 +4,335</kbd>
+<kbd>Rust</kbd> <kbd>⭐ 23,961</kbd> <kbd>🔥 이번 주 +4,335</kbd>
 
 ### `08` [openai/plugins](https://github.com/openai/plugins)
 
@@ -142,13 +142,13 @@
 
 > Gemini API, SDK, 그리고 모델/에이전트 상호작용을 위한 스킬(기능) 모음입니다.
 
-<kbd>Python</kbd> <kbd>⭐ 7,642</kbd> <kbd>🔥 이번 주 +2,247</kbd>
+<kbd>Python</kbd> <kbd>⭐ 7,643</kbd> <kbd>🔥 이번 주 +2,247</kbd>
 
 ### `10` [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
 
 > AI 학습과 추론 작업의 어려움을 해결하기 위해 설계된 고성능 분산 파일 시스템입니다.
 
-<kbd>C++</kbd> <kbd>⭐ 11,737</kbd> <kbd>🔥 이번 주 +830</kbd>
+<kbd>C++</kbd> <kbd>⭐ 11,738</kbd> <kbd>🔥 이번 주 +830</kbd>
 
 </details>
 
@@ -160,7 +160,7 @@
 
 # <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="28" alt=""> Hugging Face Trending Top 10
 
-📅 **2026-12-22** 기준 · 🕙 수집 14:02 KST
+📅 **2026-12-22** 기준 · 🕙 수집 14:07 KST
 
 [![모델](https://img.shields.io/badge/%EB%AA%A8%EB%8D%B8-FF9D00?style=for-the-badge&logo=huggingface&logoColor=black)](#models) [![Spaces](https://img.shields.io/badge/Spaces-7c3aed?style=for-the-badge&logo=huggingface&logoColor=black)](#spaces) [![맨 위로](https://img.shields.io/badge/%EB%A7%A8%20%EC%9C%84%EB%A1%9C-57606a?style=for-the-badge)](#top)
 
@@ -179,49 +179,49 @@
 
 ### 🥇 [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
 
-> Mistral의 소형 혼합 전문가(MoE) 모델로, 활성 파라미터 6.7B로 단일 GPU에서 구동할 수 있으며 텍스트와 이미지를 입력받을 수 있습니다. 1M 토큰 컨텍스트와 추론 강도 조절 기능을 제공합니다.
+> 95.2B 전체 파라미터(활성 6.7B)의 전문가 혼합(MoE) 모델로, 단일 GPU에서 제공할 수 있으면서도 프런티어급 성능을 목표로 합니다. 텍스트와 이미지를 입력받고 1M 토큰 문맥과 추론 강도 조절을 지원합니다.
 
 <kbd>image-text-to-text</kbd> <kbd>❤️ 2,252</kbd> <kbd>⬇️ 24,547</kbd> <kbd>📦 변환판 2개</kbd>
 
 ### 🥈 [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
 
-> DeepSeek-V4.1-Flash의 개선 버전으로, 여러 벤치마크에서 훨씬 큰 오픈소스 모델과 비슷한 성능을 냅니다. 특히 터미널 작업, 코딩 에이전트, OSWorld 등에서 성능을 평가했습니다.
+> DeepSeek-V4.1-Flash의 개선 버전으로, 여러 벤치마크에서 자신보다 몇 배 큰 오픈소스 모델에 맞먹는 성능을 보인다고 설명합니다. 코딩 에이전트와 연구 수학 등의 평가 결과를 함께 제시합니다.
 
 <kbd>image-text-to-text</kbd> <kbd>❤️ 4,567</kbd> <kbd>⬇️ 134,345</kbd> <kbd>📦 변환판 2개</kbd>
 
 ### 🥉 [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)
 
-> 에이전트 작업과 코딩에 특화된 300억 파라미터 언어 모델로, 로컬 환경에서 효율적으로 실행되도록 설계되었습니다. 이전 버전보다 추론과 도구 사용이 효율적이고 긴 컨텍스트를 더 잘 처리합니다.
+> 에이전트 작업과 코딩에 특화된 30B 파라미터 언어 모델로, 로컬 환경에서 효율적으로 실행되도록 설계되었습니다. 추론 효율, 도구 사용, 긴 문맥 처리가 향상되었다고 설명합니다.
 
 <kbd>image-text-to-text</kbd> <kbd>❤️ 1,350</kbd> <kbd>⬇️ 24,309</kbd> <kbd>📦 변환판 5개</kbd>
 
 ### `04` [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 
-> Qwen4 아키텍처 기반의 후처리(post-trained) 모델 가중치와 설정 파일을 담은 저장소입니다. Transformers, vLLM, SGLang 등에서 사용할 수 있으며, MTP 모듈 업데이트로 생성 속도가 개선되었습니다.
+> Qwen4 아키텍처 기반의 후처리(post-trained) 모델 가중치와 설정 파일을 담고 있으며, Transformers, vLLM, SGLang 등에서 사용할 수 있습니다. 다중 토큰 예측(MTP) 모듈이 업데이트되어 생성 속도가 개선되었습니다.
 
 <kbd>image-text-to-text</kbd> <kbd>❤️ 11,135</kbd> <kbd>⬇️ 455,790</kbd> <kbd>📦 변환판 6개</kbd>
 
 ### `05` [mistralai/NemoChonk-Flash-422B-A24B-Preview](https://huggingface.co/mistralai/NemoChonk-Flash-422B-A24B-Preview)
 
-> Mistral의 대규모 혼합 전문가(MoE) 프리뷰 모델로, 에이전트 및 코딩 작업에 강점이 있습니다. 활성 파라미터 24.1B, 1M 토큰 컨텍스트를 지원하며 텍스트와 이미지를 입력받습니다.
+> 422.1B 전체 파라미터(활성 24.1B)의 전문가 혼합 모델로, 속도와 비용 균형이 좋은 프로덕션용 AI를 목표로 합니다. 특히 에이전트 및 코딩 작업에 강하며, 텍스트와 이미지를 입력받고 1M 토큰 문맥을 지원합니다.
 
 <kbd>image-text-to-text</kbd> <kbd>❤️ 828</kbd> <kbd>⬇️ 6,537</kbd>
 
 ### `06` [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
 
-> 에이전트형 코딩에 특화된 30B 규모 MoE(전문가 혼합) 오픈 모델로, 실제 활성 파라미터는 3B입니다. 소프트웨어 공학, 터미널, 프론트엔드 등 약 100만 개의 환경과 과제로 학습되었습니다.
+> 3B 활성 파라미터를 가진 30B MoE 오픈 모델로, 대규모로 만든 에이전트형 코딩 환경과 데이터로 학습되어 코딩 작업에서 뛰어난 성능을 목표로 합니다.
 
 <kbd>text-generation</kbd> <kbd>❤️ 756</kbd> <kbd>⬇️ 7,907</kbd>
 
 ### `07` [apple/FLiTo](https://huggingface.co/apple/FLiTo)
 
-> 이미지 한 장으로 3D 모델을 빠르게 만드는 one-step 이미지-to-3D 모델입니다. B200에서 0.2초, 맥북 M5 Max에서 3.2초면 생성하며, 결과는 3D 가우시안이나 메시로 표현됩니다.
+> 이미지를 한 번의 단계로 3D 모델로 빠르게 바꾸는 모델로, 고품질 3D 가우시안과 메시를 생성합니다.
 
 <kbd>image-to-3d</kbd> <kbd>❤️ 777</kbd> <kbd>⬇️ 0</kbd>
 
 ### `08` [Qwen/Qwen3.8-27B](https://huggingface.co/Qwen/Qwen3.8-27B)
 
-> 사진과 영상을 이해하는 27B 규모의 비전-언어 모델로, 코딩, 업무, 연구 및 장시간 에이전트 작업에 활용할 수 있습니다. Hugging Face Transformers 등 여러 추론 도구에서 사용할 수 있는 모델 가중치를 제공합니다.
+> 코딩, 업무, 연구, 장기 에이전트 작업에 강점이 있는 27B 규모의 오픈 비전-언어 모델로, 이미지와 영상을 이해할 수 있습니다.
 
 <kbd>image-text-to-text</kbd> <kbd>❤️ 21,613</kbd> <kbd>⬇️ 3,380,983</kbd> <kbd>📦 변환판 1개</kbd>
 
@@ -233,7 +233,7 @@
 
 ### `10` [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/ACE-Music/ACE-Music-V1-Flash)
 
-> 곡에 대한 설명과 가사를 입력하면 전체 곡을 만들어 실시간 스트리밍으로 제공하는 음악 생성 모델입니다.
+> 곡 설명과 가사를 입력하면 완성된 노래를 실시간 스트리밍으로 만들어 주는 음악 생성 모델입니다.
 
 <kbd>text-to-audio</kbd> <kbd>❤️ 1,337</kbd> <kbd>⬇️ 12,592</kbd>
 
@@ -250,37 +250,37 @@
 
 ### 🥇 [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard)
 
-> 코딩 에이전트 하네스(도구 틀) 중 어떤 것을 모델에 써야 할지 비교해 보여주는 순위표입니다.
+> 코딩 에이전트 하네스 중 어떤 것을 내 모델에 써야 할지 비교해 보여주는 리더보드 프로젝트입니다.
 
 <kbd>❤️ 983</kbd>
 
 ### 🥈 [Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora](https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora)
 
-> Wan2.2 14B 모델에 나만의 LoRA를 적용해 이미지를 영상으로 만드는 도구로, 빠른 옵션과 ZeroGPU 비용, 설정 프로필을 지원합니다.
+> Wan2.2 14B 모델용 커스텀 LoRA를 사용해 이미지에서 비디오를 만드는 도구로, 빠른 옵션, ZeroGPU 비용, 설정 프로필을 제공합니다.
 
 <kbd>❤️ 156</kbd>
 
 ### 🥉 [hugging-apps/bfs-best-face-swap](https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap)
 
-> BFS LoRA를 사용해 Qwen-Image-2.1 모델로 얼굴(머리) 바꾸기를 수행하는 도구이며, turbo 버전도 포함합니다.
+> BFS LoRA를 Qwen-Image-2.1(+turbo)에 적용해 얼굴이나 머리를 바꿔 주는 헤드 스왑 도구입니다.
 
 <kbd>❤️ 1,467</kbd>
 
 ### `04` [HuggingFaceTB/smol-training-playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)
 
-> 세계 수준의 대규모 언어 모델을 만드는 노하우를 정리한 학습 가이드북입니다.
+> 세계적 수준의 LLM을 만드는 비결을 정리한 학습 가이드북입니다.
 
 <kbd>❤️ 3,522</kbd>
 
 ### `05` [facebook/ActionMeshV2](https://huggingface.co/spaces/facebook/ActionMeshV2)
 
-> 영상을 입력받아 움직이는(애니메이션) 3D 메시를 생성하는 프로젝트입니다.
+> 영상으로부터 움직이는 애니메이션 메시(3D 모델)를 생성하는 프로젝트입니다.
 
 <kbd>❤️ 79</kbd>
 
 ### `06` [Poij3012/Myspace](https://huggingface.co/spaces/Poij3012/Myspace)
 
-> Qwen Image 2.1 Uncensored 모델로 이미지를 생성하고 편집할 수 있는 프로젝트입니다.
+> Qwen Image 2.1의 검열이 없는 버전으로, 이미지를 생성하고 편집할 수 있는 프로젝트입니다.
 
 <kbd>❤️ 102</kbd>
 
@@ -298,13 +298,13 @@
 
 ### `09` [MiniMaxAI/minimax-h3-image](https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image)
 
-> MiniMax-H3-Image 모델로 6단계 만에 텍스트에서 이미지를 만들고 여러 이미지를 편집하는 프로젝트입니다.
+> MiniMax H3 이미지 모델로 6단계 만에 텍스트로 이미지를 만들고 여러 이미지를 편집하는 프로젝트입니다.
 
 <kbd>❤️ 718</kbd>
 
 ### `10` [ACE-Music/ACE-Music-V1-Flash](https://huggingface.co/spaces/ACE-Music/ACE-Music-V1-Flash)
 
-> 곡에 대한 설명과 가사를 입력하면 전체 곡을 만들어 실시간 스트리밍으로 제공하는 음악 생성 모델입니다.
+> 곡 설명과 가사를 입력하면 완성된 노래를 실시간 스트리밍으로 만들어 주는 음악 생성 모델입니다.
 
 <kbd>❤️ 131</kbd>
 

@@ -45,7 +45,8 @@ def fetch(since):
 
 def add_korean(entries):
     """Add a Korean summary to each entry. On failure the original text is kept."""
-    items = [{"repo": e["repo"], "description": e["description"]} for e in entries]
+    unique = {e["repo"]: e["description"] for e in entries}
+    items = [{"repo": repo, "description": text_} for repo, text_ in unique.items()]
     prompt = (
         "Below is a JSON list of GitHub repositories. For each one, explain in easy Korean, "
         "in 1-2 sentences, what the project does, using only its description. "
@@ -71,6 +72,26 @@ def add_korean(entries):
         print(f"::warning::Korean summary failed: {str(detail)[:300]}")
 
 
+def section(entries, period):
+    lines = []
+    for rank, e in enumerate(entries, 1):
+        total = "-" if e["stars_total"] is None else f"{e['stars_total']:,}"
+        gained = "-" if e["stars_period"] is None else f"+{e['stars_period']:,}"
+        # Descriptions come from other people's repositories, so show them as plain text.
+        description = e.get("description_ko") or e["description"] or "설명 없음"
+        description = html.escape(description, quote=False)
+        description = re.sub(r"([\\`*_\[\]|~@#])", r"\\\1", description)
+        lines += [
+            f"### {rank}. [{e['repo']}]({e['url']})",
+            "",
+            description,
+            "",
+            f"{e['language'] or '언어 미표시'} · ⭐ {total} · {period} {gained}",
+            "",
+        ]
+    return lines
+
+
 def readme(data):
     captured = data["captured_at"][:16].replace("T", " ")
     lines = [
@@ -78,23 +99,19 @@ def readme(data):
         "",
         f"**{data['date']}** 기준 (수집: {captured} KST)",
         "",
+        "[일간](#일간) · [주간](#주간)",
+        "",
+        "## 일간",
+        "",
+        *section(data["lists"]["daily"], "오늘"),
+        "## 주간",
+        "",
+        *section(data["lists"]["weekly"], "이번 주"),
+        "---",
+        "",
+        "지난 기록은 [data](data) 폴더에 있습니다.",
+        "",
     ]
-    for rank, e in enumerate(data["lists"]["daily"], 1):
-        total = "-" if e["stars_total"] is None else f"{e['stars_total']:,}"
-        today = "-" if e["stars_period"] is None else f"+{e['stars_period']:,}"
-        # Descriptions come from other people's repositories, so show them as plain text.
-        description = e.get("description_ko") or e["description"] or "설명 없음"
-        description = html.escape(description, quote=False)
-        description = re.sub(r"([\\`*_\[\]|~@#])", r"\\\1", description)
-        lines += [
-            f"## {rank}. [{e['repo']}]({e['url']})",
-            "",
-            description,
-            "",
-            f"{e['language'] or '언어 미표시'} · ⭐ {total} · 오늘 {today}",
-            "",
-        ]
-    lines += ["---", "", "지난 기록은 [data](data) 폴더에 있습니다.", ""]
     return "\n".join(lines)
 
 
@@ -108,7 +125,7 @@ def main():
         "source": "https://github.com/trending",
         "lists": {since: fetch(since) for since in ("daily", "weekly")},
     }
-    add_korean(data["lists"]["daily"])
+    add_korean(data["lists"]["daily"] + data["lists"]["weekly"])
     out = Path("data") / f"{date}.json"
     out.parent.mkdir(exist_ok=True)
     out.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")

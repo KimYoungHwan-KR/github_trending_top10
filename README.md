@@ -1,66 +1,132 @@
 # GitHub Trending Top 10
 
-**2026-12-22** 기준 (수집: 2026-12-22 10:57 KST)
+**2026-12-22** 기준 (수집: 2026-12-22 11:42 KST)
 
-## 1. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
+[일간](#일간) · [주간](#주간)
 
-Claude Code, Codex, Cursor, Gemini CLI 등 여러 AI 에이전트에서 쓸 수 있는 3,899개 이상의 재사용 가능한 스킬을 제공합니다. 로컬 카탈로그 검색, 에이전트 기반 선택, 계획 미리보기 기능과 CLI, MCP, 플러그인을 포함합니다.
+## 일간
 
-Python · ⭐ 53,456 · 오늘 +753
+### 1. [sickn33/agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills)
 
-## 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.
 
-코딩 에이전트가 코드로부터 시네마틱 런칭 영상과 모션 디자인을 만들어 주는 프로젝트입니다.
+Python · ⭐ 53,498 · 오늘 +753
 
-TypeScript · ⭐ 8,972 · 오늘 +1,926
+### 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
 
-## 3. [google/GNM](https://github.com/google/GNM)
+Cinematic launch films and motion design from code, directed by your coding agent.
 
-매개변수로 조절 가능한 인체 모델과 인지 스택으로 이루어진 오픈 생태계이며, 첫 모델로 GNM Head를 제공합니다.
+TypeScript · ⭐ 9,060 · 오늘 +1,926
 
-Python · ⭐ 6,767 · 오늘 +1,839
+### 3. [google/GNM](https://github.com/google/GNM)
 
-## 4. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
+An open ecosystem of parametric human models and perception stacks, starting with GNM Head.
 
-가장 많이 알려진 오픈소스 침투 테스트 하네스입니다.
+Python · ⭐ 6,863 · 오늘 +1,839
 
-TypeScript · ⭐ 4,133 · 오늘 +1,134
+### 4. [openhackai/OpenHack](https://github.com/openhackai/OpenHack)
 
-## 5. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
+The \#1 Open Source Pentest Harness
 
-완전 로컬에서 동작하는 오픈소스 ElevenLabs 대안으로, 음성 복제, 음성 디자인, 영상 더빙, 받아쓰기, 전사, 오디오북 제작을 646개 언어로 지원합니다.
+TypeScript · ⭐ 4,174 · 오늘 +1,134
 
-Python · ⭐ 133,227 · 오늘 +1,640
+### 5. [debpalash/VoiceStudio](https://github.com/debpalash/VoiceStudio)
 
-## 6. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
+VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription &amp; audiobook creation in 646 languages.
 
-개인 회의를 위한 오픈소스 로컬 우선 AI 메모장입니다. 봇 없이 로컬 SQLite를 사용하며, BYOK를 지원하고 Granola의 네이티브 Rust/GPUI 대안입니다.
+Python · ⭐ 133,271 · 오늘 +1,640
 
-Rust · ⭐ 12,591 · 오늘 +793
+### 6. [fastrepl/anarlog](https://github.com/fastrepl/anarlog)
 
-## 7. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
+Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK &amp; native Rust/GPUI alternative to Granola.
 
-개인 트레이딩 에이전트인 Vibe-Trading입니다.
+Rust · ⭐ 12,623 · 오늘 +793
 
-Python · ⭐ 41,748 · 오늘 +311
+### 7. [HKUDS/Vibe-Trading](https://github.com/HKUDS/Vibe-Trading)
 
-## 8. [NVIDIA/garak](https://github.com/NVIDIA/garak)
+"Vibe-Trading: Your Personal Trading Agent"
 
-LLM의 취약점을 점검하는 스캐너입니다.
+Python · ⭐ 41,780 · 오늘 +311
 
-Python · ⭐ 11,930 · 오늘 +678
+### 8. [NVIDIA/garak](https://github.com/NVIDIA/garak)
 
-## 9. [scenario-labs/skills](https://github.com/scenario-labs/skills)
+the LLM vulnerability scanner
 
-AI 에이전트에서 이미지, 영상, 오디오, 3D 결과물을 바로 쓸 수 있게 만들어 줍니다. 알맞은 모델을 고르고, 비용을 먼저 계산하며, Scenario MCP로 캐릭터와 브랜드의 일관성을 유지하고, Blender, Maya, ZBrush, Unreal, Unity를 다루는 전문 팀 스킬도 포함합니다.
+Python · ⭐ 11,965 · 오늘 +678
 
-Python · ⭐ 5,718 · 오늘 +115
+### 9. [scenario-labs/skills](https://github.com/scenario-labs/skills)
 
-## 10. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+Get production-ready images, video, audio, and 3D from any AI agent: skills that pick the right model, price before spending, and keep characters and brands consistent through the Scenario MCP, plus expert teams that drive Blender, Maya, ZBrush, Unreal, and Unity.
 
-Claude Code, Codex, Opencode, Cursor 등을 위한 에이전트 하네스 성능 최적화 시스템입니다. 스킬, 인스팅트, 메모리, 보안, 리서치 우선 개발 기능을 제공합니다.
+Python · ⭐ 5,736 · 오늘 +115
 
-JavaScript · ⭐ 326,344 · 오늘 +616
+### 10. [affaan-m/ECC](https://github.com/affaan-m/ECC)
+
+The agent harness performance optimization system. Skills, instincts, memory, security, and research-first development for Claude Code, Codex, Opencode, Cursor and beyond.
+
+JavaScript · ⭐ 326,362 · 오늘 +616
+
+## 주간
+
+### 1. [BitterSecurity/Decepticon](https://github.com/BitterSecurity/Decepticon)
+
+Autonomous Hacking Agent for Red Team
+
+Python · ⭐ 21,970 · 이번 주 +8,514
+
+### 2. [Leonxlnx/cinetic](https://github.com/Leonxlnx/cinetic)
+
+Cinematic launch films and motion design from code, directed by your coding agent.
+
+TypeScript · ⭐ 9,063 · 이번 주 +6,203
+
+### 3. [openai/plugins](https://github.com/openai/plugins)
+
+OpenAI Plugins
+
+JavaScript · ⭐ 12,640 · 이번 주 +3,891
+
+### 4. [shanraisshan/claude-code-best-practice](https://github.com/shanraisshan/claude-code-best-practice)
+
+from vibe coding to agentic engineering - practice makes claude perfect
+
+HTML · ⭐ 74,867 · 이번 주 +4,857
+
+### 5. [twobirdsfly/Hentai-Park](https://github.com/twobirdsfly/Hentai-Park)
+
+跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 \| Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls
+
+TypeScript · ⭐ 23,727 · 이번 주 +9,060
+
+### 6. [Ray-lea/Argus](https://github.com/Ray-lea/Argus)
+
+现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.
+
+Rust · ⭐ 31,249 · 이번 주 +11,237
+
+### 7. [google-gemini/gemini-skills](https://github.com/google-gemini/gemini-skills)
+
+Skills for the Gemini API, SDK and model/agent interactions
+
+Python · ⭐ 7,626 · 이번 주 +2,247
+
+### 8. [deepseek-ai/3FS](https://github.com/deepseek-ai/3FS)
+
+A high-performance distributed file system designed to address the challenges of AI training and inference workloads.
+
+C++ · ⭐ 11,668 · 이번 주 +830
+
+### 9. [mattpocock/skills](https://github.com/mattpocock/skills)
+
+Skills for Real Engineers. Straight from my .agents directory.
+
+Shell · ⭐ 354,726 · 이번 주 +7,815
+
+### 10. [magnitudedev/magnitude](https://github.com/magnitudedev/magnitude)
+
+Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.
+
+Rust · ⭐ 23,916 · 이번 주 +4,335
 
 ---
 

@@ -1,0 +1,130 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Trending Top 10</title>
+<style>
+:root{--bg:#f6f8fa;--card:#fff;--fg:#1f2328;--sub:#59636e;--line:#d1d9e0;--accent:#0969da;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#0d1117;--card:#161b22;--fg:#e6edf3;--sub:#9198a1;--line:#30363d;--accent:#4493f8;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Malgun Gothic",sans-serif}
+header{position:sticky;top:0;z-index:1;background:var(--card);border-bottom:1px solid var(--line)}
+.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.top{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;padding-top:12px}
+h1{font-size:20px;margin:0}
+input{font:inherit;color:inherit;background:var(--bg);border:1px solid var(--line);border-radius:6px;padding:2px 8px}
+nav{display:flex;gap:4px;margin-top:8px}
+nav button{flex:1;font:inherit;font-size:14px;color:var(--sub);background:none;border:0;border-bottom:3px solid transparent;padding:8px 2px;cursor:pointer}
+nav button[aria-selected=true]{color:var(--fg);font-weight:700;border-bottom-color:var(--accent)}
+.note{color:var(--sub);font-size:14px;margin:12px 0}
+ol{list-style:none;margin:0 0 32px;padding:0}
+li{display:flex;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px;margin-bottom:10px}
+.rank{min-width:28px;text-align:center;font-weight:700;color:var(--sub)}
+.body{min-width:0}
+a{color:var(--accent);font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+p{margin:4px 0 8px}
+.chip{display:inline-block;font-size:12px;color:var(--sub);border:1px solid var(--line);border-radius:99px;padding:0 8px;margin:0 4px 4px 0}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><h1>📊 Trending Top 10</h1><input type="date" id="date" aria-label="날짜"></div>
+  <nav role="tablist" id="tabs"></nav>
+</div></header>
+<main class="wrap"><div class="note" id="note">불러오는 중…</div><ol id="list"></ol></main>
+<script>
+const RAW = "https://raw.githubusercontent.com/KimYoungHwan-KR/github_trending_top10/main/";
+const TABS = [
+  {id:"daily",  label:"GitHub 일간", dir:"data",    list:"daily",  rule:"오늘 추가된 스타가 많은 순"},
+  {id:"weekly", label:"GitHub 주간", dir:"data",    list:"weekly", rule:"이번 주 추가된 스타가 많은 순"},
+  {id:"models", label:"HF 모델",     dir:"data-hf", list:"models"},
+  {id:"spaces", label:"HF Spaces",   dir:"data-hf", list:"spaces"}
+];
+const $ = id => document.getElementById(id);
+const num = n => n.toLocaleString("ko-KR");
+const shift = (day, n) => new Date(Date.parse(day) + n * 864e5).toISOString().slice(0, 10);
+const today = new Date(Date.now() + 9 * 36e5).toISOString().slice(0, 10);
+const cache = {};
+let tab = TABS.find(t => "#" + t.id === location.hash) || TABS[0];
+let picked = null, seq = 0;
+
+function load(dir, day) {
+  const key = dir + "/" + day;
+  if (!cache[key]) cache[key] = fetch(RAW + key + ".json").then(r => {
+    if (r.status === 404) return null;
+    if (!r.ok) throw new Error(r.status);
+    return r.json();
+  }).catch(e => { delete cache[key]; throw e; });
+  return cache[key];
+}
+async function latest(dir, from) {
+  for (let i = 0; i < 14; i++) {
+    const data = await load(dir, shift(from, -i));
+    if (data) return data;
+  }
+  return null;
+}
+function el(tag, text, cls) {
+  const node = document.createElement(tag);
+  if (text != null) node.textContent = text;
+  if (cls) node.className = cls;
+  return node;
+}
+function item(e, rank, isNew) {
+  const li = el("li"), body = el("div", null, "body"), a = el("a", e.repo);
+  if (/^https:\/\/(github\.com|huggingface\.co)\//.test(e.url)) a.href = e.url;
+  a.target = "_blank"; a.rel = "noopener";
+  body.append(a);
+  if (isNew) body.append(" 🆕");
+  body.append(el("p", e.description_ko || e.description || "설명 없음"));
+  const chips = [];
+  if ("stars_total" in e) {
+    chips.push(e.language || "언어 미표시");
+    if (e.stars_total != null) chips.push("⭐ " + num(e.stars_total));
+    if (e.stars_period != null) chips.push("🔥 +" + num(e.stars_period));
+  } else {
+    if (e.kind) chips.push(e.kind);
+    chips.push("❤️ " + num(e.likes || 0));
+    if (e.gained != null) chips.push("🔥 " + (e.gained >= 0 ? "+" : "") + num(e.gained));
+    if (e.downloads != null) chips.push("⬇️ " + num(e.downloads));
+    if (e.variants) chips.push("📦 변환판 " + e.variants + "개");
+  }
+  chips.forEach(c => body.append(el("span", c, "chip")));
+  li.append(el("div", ["🥇","🥈","🥉"][rank - 1] || String(rank), "rank"), body);
+  return li;
+}
+async function show() {
+  const mine = ++seq, t = tab;
+  [...$("tabs").children].forEach(b => b.setAttribute("aria-selected", b.dataset.id === t.id));
+  $("list").replaceChildren();
+  $("note").textContent = "불러오는 중…";
+  try {
+    const data = picked ? await load(t.dir, picked) : await latest(t.dir, today);
+    const old = data && t.dir === "data-hf" ? await latest(t.dir, shift(data.date, -1)) : null;
+    if (mine !== seq) return;
+    if (!data) { $("note").textContent = "이 날짜의 기록이 없습니다."; return; }
+    $("date").value = data.date;
+    const gained = data.lists[t.list].some(e => e.gained != null);
+    const rule = t.rule || (gained ? "직전 기록 이후 늘어난 ❤️가 많은 순" : "Hugging Face 트렌딩 점수 순");
+    $("note").textContent = data.date + " 기준 · 수집 " + data.captured_at.slice(11, 16) + " KST · " + rule;
+    const value = e => (t.dir === "data" ? e.stars_period : e.gained) ?? -Infinity;
+    const seen = old && new Set(old.lists[t.list].map(e => e.repo));
+    [...data.lists[t.list]].sort((a, b) => value(b) - value(a) || 0)
+      .forEach((e, i) => $("list").append(item(e, i + 1, seen && !seen.has(e.repo))));
+  } catch (err) {
+    if (mine === seq) $("note").textContent = "불러오지 못했습니다. 잠시 후 새로고침해 주세요.";
+  }
+}
+TABS.forEach(t => {
+  const b = el("button", t.label);
+  b.dataset.id = t.id; b.setAttribute("role", "tab");
+  b.onclick = () => { tab = t; history.replaceState(null, "", "#" + t.id); scrollTo(0, 0); show(); };
+  $("tabs").append(b);
+});
+$("date").max = today;
+$("date").onchange = () => { picked = $("date").value || null; show(); };
+show();
+</script>
+</body>
+</html>

@@ -155,6 +155,7 @@ def readme(data):
         '<a name="top"></a>',
         "",
         *header(icon, "GitHub Trending Top 10", data["date"], clock, [
+            badge("웹에서 탭으로 보기", "8250df", "https://kimyounghwan-kr.github.io/github_trending_top10/"),
             badge("일간", "2da44e", "#daily", "github"),
             badge("주간", "0969da", "#weekly", "github"),
             badge("Hugging Face", "FFD21E", "huggingface.md", "huggingface"),

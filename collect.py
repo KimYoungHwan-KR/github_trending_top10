@@ -109,6 +109,7 @@ def section(entries, period):
             "",
             f"{e['language'] or '언어 미표시'} · ⭐ {total} · {period} {gained}",
             "",
+            *(["---", ""] if rank < len(entries) else []),
         ]
     return lines
 
@@ -116,7 +117,11 @@ def section(entries, period):
 def readme(data):
     captured = data["captured_at"][:16].replace("T", " ")
     lines = [
-        "# GitHub Trending Top 10",
+        '# <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.githubassets.com/favicons/favicon-dark.png"><img src="https://github.githubassets.com/favicons/favicon.png" width="28" alt=""></picture> GitHub Trending Top 10',
+        "",
+        '<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.githubassets.com/favicons/favicon-dark.png"><img src="https://github.githubassets.com/favicons/favicon.png" width="16" alt=""></picture> **GitHub** · <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="16" alt=""> [Hugging Face](huggingface.md)',
+        "",
+        "---",
         "",
         f"**{data['date']}** 기준 (수집: {captured} KST)",
         "",
@@ -125,6 +130,8 @@ def readme(data):
         "## 일간",
         "",
         *section(data["lists"]["daily"], "오늘"),
+        "---",
+        "",
         "## 주간",
         "",
         *section(data["lists"]["weekly"], "이번 주"),

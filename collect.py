@@ -1,4 +1,4 @@
-import html, json, re, subprocess, sys, tempfile, urllib.request
+import html, json, re, subprocess, sys, tempfile, urllib.parse, urllib.request
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
@@ -93,6 +93,39 @@ def add_korean(entries):
             e["description_ko"] = summaries[e["repo"]]
 
 
+def badge(label, color, link, logo=None):
+    text = urllib.parse.quote(label.replace("-", "--").replace("_", "__"))
+    extra = f"&logo={logo}&logoColor={'black' if logo == 'huggingface' else 'white'}" if logo else ""
+    return f"[![{label}](https://img.shields.io/badge/{text}-{color}?style=for-the-badge{extra})]({link})"
+
+
+def header(icon, title, date, captured, badges):
+    """Centered title, date and button-like menu."""
+    return [
+        '<div align="center">',
+        "",
+        f"# {icon} {title}",
+        "",
+        f"📅 **{date}** 기준 · 🕙 수집 {captured} KST",
+        "",
+        " ".join(badges),
+        "",
+        "</div>",
+        "",
+    ]
+
+
+def card(rank, e, chips):
+    """One ranked entry: medal or number, quoted summary, small stat chips."""
+    mark = {1: "🥇", 2: "🥈", 3: "🥉"}.get(rank, f"`{rank:02d}`")
+    return [f"### {mark} [{e['repo']}]({e['url']}){e.get('flag', '')}", "", f"> {e['text']}", "",
+            " ".join(chips), ""]
+
+
+def chip(text):
+    return "<kbd>" + html.escape(text, quote=False) + "</kbd>"
+
+
 def section(entries, period):
     lines = []
     for rank, e in enumerate(entries, 1):
@@ -102,37 +135,34 @@ def section(entries, period):
         description = e.get("description_ko") or e["description"] or "설명 없음"
         description = html.escape(description, quote=False)
         description = re.sub(r"([\\`*_\[\]|~@#])", r"\\\1", description)
-        lines += [
-            f"### {rank}. [{e['repo']}]({e['url']})",
-            "",
-            description,
-            "",
-            f"{e['language'] or '언어 미표시'} · ⭐ {total} · {period} {gained}",
-            "",
-            *(["---", ""] if rank < len(entries) else []),
-        ]
+        chips = [chip(e["language"] or "언어 미표시"), chip(f"⭐ {total}"), chip(f"🔥 {period} {gained}")]
+        lines += card(rank, {**e, "text": description}, chips)
     return lines
 
 
 def readme(data):
-    captured = data["captured_at"][:16].replace("T", " ")
+    day, clock = data["captured_at"][:10], data["captured_at"][11:16]
+    icon = '<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.githubassets.com/favicons/favicon-dark.png"><img src="https://github.githubassets.com/favicons/favicon.png" width="28" alt=""></picture>'
     lines = [
-        '# <picture><source media="(prefers-color-scheme: dark)" srcset="https://github.githubassets.com/favicons/favicon-dark.png"><img src="https://github.githubassets.com/favicons/favicon.png" width="28" alt=""></picture> GitHub Trending Top 10',
+        '<a name="top"></a>',
         "",
-        '<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.githubassets.com/favicons/favicon-dark.png"><img src="https://github.githubassets.com/favicons/favicon.png" width="16" alt=""></picture> **GitHub** · <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="16" alt=""> [Hugging Face](huggingface.md)',
-        "",
+        *header(icon, "GitHub Trending Top 10", data["date"], clock, [
+            badge("일간", "2da44e", "#daily", "github"),
+            badge("주간", "0969da", "#weekly", "github"),
+            badge("Hugging Face", "FFD21E", "huggingface.md", "huggingface"),
+        ]),
         "---",
         "",
-        f"**{data['date']}** 기준 (수집: {captured} KST)",
+        '<a name="daily"></a>',
         "",
-        "[일간](#일간) · [주간](#주간)",
-        "",
-        "## 일간",
+        "## 🔥 일간",
         "",
         *section(data["lists"]["daily"], "오늘"),
         "---",
         "",
-        "## 주간",
+        '<a name="weekly"></a>',
+        "",
+        "## 📈 주간",
         "",
         *section(data["lists"]["weekly"], "이번 주"),
         "---",

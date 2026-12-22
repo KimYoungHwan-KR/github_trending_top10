@@ -2,10 +2,11 @@ import html, json, re, urllib.request
 from datetime import datetime, timedelta
 from pathlib import Path
 
-from collect import KST, add_korean
+from collect import KST, add_korean, badge, card, chip, header
 
 HUB = "https://huggingface.co"
 DATA = Path("data-hf")
+ICON = '<img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="28" alt="">'
 
 
 def get(url):
@@ -95,39 +96,56 @@ def section(entries, old):
     seen = None if old is None else {e["repo"] for e in old}
     lines = []
     for rank, e in enumerate(entries, 1):
-        new = " 🆕" if seen is not None and e["repo"] not in seen else ""
-        stats = [plain(e["kind"])] if e.get("kind") else []
-        stats.append(f"❤️ {e['likes'] or 0:,}")
+        flag = " 🆕" if seen is not None and e["repo"] not in seen else ""
+        chips = [chip(e["kind"])] if e.get("kind") else []
+        chips.append(chip(f"❤️ {e['likes'] or 0:,}"))
         if e.get("downloads") is not None:
-            stats.append(f"⬇️ {e['downloads']:,}")
+            chips.append(chip(f"⬇️ {e['downloads']:,}"))
         if e.get("variants"):
-            stats.append(f"변환판 {e['variants']}개 묶음")
-        lines += [
-            f"### {rank}. [{e['repo']}]({e['url']}){new}",
-            "",
-            plain(e.get("description_ko") or "설명 없음"),
-            "",
-            " · ".join(stats),
-            "",
-            *(["---", ""] if rank < len(entries) else []),
-        ]
+            chips.append(chip(f"📦 변환판 {e['variants']}개"))
+        text = plain(e.get("description_ko") or "설명 없음")
+        lines += card(rank, {**e, "flag": flag, "text": text}, chips)
     return lines
 
 
-def add_to_readme(lines):
+def page(date, clock, lists, old, first_button):
+    return [
+        *header(ICON, "Hugging Face Trending Top 10", date, clock, [
+            badge("모델", "FF9D00", "#models", "huggingface"),
+            badge("Spaces", "7c3aed", "#spaces", "huggingface"),
+            first_button,
+        ]),
+        "🆕 = 직전 기록의 Top 10에 없던 항목",
+        "",
+        "---",
+        "",
+        '<a name="models"></a>',
+        "",
+        "## 🤖 모델",
+        "",
+        *section(lists["models"], old and old["models"]),
+        "---",
+        "",
+        '<a name="spaces"></a>',
+        "",
+        "## 🚀 Spaces",
+        "",
+        *section(lists["spaces"], old and old["spaces"]),
+    ]
+
+
+def add_to_readme(block):
     """Put the Hugging Face lists below the GitHub lists that collect.py wrote."""
     readme = Path("README.md")
-    page = readme.read_text(encoding="utf-8")
+    text = readme.read_text(encoding="utf-8")
     footer = "---\n\n지난 기록은 [data](data) 폴더에 있습니다."
-    if footer not in page:
+    if footer not in text:
         print("::warning::README footer not found; Hugging Face lists were not added")
         return
-    # Title of huggingface.md, then everything from the date line down (no second menu).
-    start = next(i for i, line in enumerate(lines) if line.endswith("KST)"))
-    block = "\n".join(["---", "", '<a name="hf"></a>', "", lines[0], "", *lines[start:-4]])
-    page = page.replace("(huggingface.md)", "(#hf)")
-    page = page.replace(footer, block + "\n" + footer.replace("폴더", "폴더와 [data-hf](data-hf) 폴더", 1))
-    readme.write_text(page, encoding="utf-8")
+    block = "\n".join(["---", "", '<a name="hf"></a>', "", *block])
+    text = text.replace("(huggingface.md)", "(#hf)")
+    text = text.replace(footer, block + "\n" + footer.replace("폴더", "폴더와 [data-hf](data-hf) 폴더", 1))
+    readme.write_text(text, encoding="utf-8")
 
 
 def main():
@@ -143,25 +161,11 @@ def main():
     out = DATA / f"{date}.json"
     out.write_text(json.dumps({"date": date, "captured_at": captured, "lists": lists},
                               ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    lines = [
-        '# <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="28" alt=""> Hugging Face Trending Top 10',
-        "",
-        '<picture><source media="(prefers-color-scheme: dark)" srcset="https://github.githubassets.com/favicons/favicon-dark.png"><img src="https://github.githubassets.com/favicons/favicon.png" width="16" alt=""></picture> [GitHub](README.md) · <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="16" alt=""> **Hugging Face**',
-        "",
-        "---",
-        "",
-        f"**{date}** 기준 (수집: {captured[:16].replace('T', ' ')} KST)",
-        "",
-        "[모델](#모델) · [Spaces](#spaces)",
-        "",
-        "🆕는 직전 기록의 Top 10에 없던 항목입니다.",
-        "",
-        "## 모델", "", *section(lists["models"], old and old["models"]),
-        "---", "", "## Spaces", "", *section(lists["spaces"], old and old["spaces"]),
-        "---", "", "지난 기록은 [data-hf](data-hf) 폴더에 있습니다.", "",
-    ]
-    Path("huggingface.md").write_text("\n".join(lines), encoding="utf-8")
-    add_to_readme(lines)
+    clock = captured[11:16]
+    own = page(date, clock, lists, old, badge("GitHub", "24292f", "README.md", "github"))
+    own += ["---", "", "지난 기록은 [data-hf](data-hf) 폴더에 있습니다.", ""]
+    Path("huggingface.md").write_text("\n".join(own), encoding="utf-8")
+    add_to_readme(page(date, clock, lists, old, badge("맨 위로", "57606a", "#top")))
     print(f"saved {out}, huggingface.md and README.md")
 
 

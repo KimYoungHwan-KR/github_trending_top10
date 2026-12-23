@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-23",
+  "captured_at": "2026-12-24T04:41:30+09:00",
+  "source": "https://github.com/trending",
+  "lists": {
+    "daily": [
+      {
+        "repo": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+        "language": "Python",
+        "stars_total": 10880,
+        "forks_total": 898,
+        "stars_period": 2976,
+        "description_ko": "데스크톱, 브라우저, 터미널 작업을 격리된 대상 기기에서 수행하는 컴퓨터 사용 에이전트와 CLI 도구입니다."
+      },
+      {
+        "repo": "google/GNM",
+        "url": "https://github.com/google/GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "stars_total": 8892,
+        "forks_total": 794,
+        "stars_period": 1059,
+        "description_ko": "매개변수로 조절 가능한 인체 모델과 인식 스택을 제공하는 오픈 생태계이며, 첫 번째 결과물은 GNM Head입니다."
+      },
+      {
+        "repo": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "stars_total": 12494,
+        "forks_total": 1311,
+        "stars_period": 494,
+        "description_ko": "AI 학습과 추론 작업에서 발생하는 문제를 해결하기 위해 설계된 고성능 분산 파일 시스템입니다."
+      },
+      {
+        "repo": "google/skills",
+        "url": "https://github.com/google/skills",
+        "description": "Agent Skills for Google products and technologies",
+        "language": "Python",
+        "stars_total": 27102,
+        "forks_total": 2256,
+        "stars_period": 430,
+        "description_ko": "Google 제품과 기술을 위한 에이전트 스킬 모음입니다."
+      },
+      {
+        "repo": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "stars_total": 43066,
+        "forks_total": 6790,
+        "stars_period": 744,
+        "description_ko": "개인용 트레이딩 에이전트라고 소개되는 프로젝트입니다. 설명이 짧아 구체적인 기능은 알 수 없습니다."
+      },
+      {
+        "repo": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "description": "the LLM vulnerability scanner",
+        "language": "Python",
+        "stars_total": 12864,
+        "forks_total": 1897,
+        "stars_period": 508,
+        "description_ko": "LLM의 취약점을 자동으로 점검하는 스캐너 도구입니다."
+      },
+      {
+        "repo": "google-research/harness2",
+        "url": "https://github.com/google-research/harness2",
+        "description": null,
+        "language": "Python",
+        "stars_total": 32978,
+        "forks_total": 3235,
+        "stars_period": 839,
+        "description_ko": "설명 없음"
+      },
+      {
+        "repo": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "stars_total": 60305,
+        "forks_total": 4675,
+        "stars_period": 419,
+        "description_ko": "하이브리드 방식(결정적 파이프라인과 LLM 에이전트)으로 코드를 리뷰하는 도구입니다. NPE, 스레드 안전성, XSS, SQL 인젝션 같은 문제를 줄 단위로 지적해 주며, 여러 언어를 지원합니다."
+      },
+      {
+        "repo": "openhackai/OpenHack",
+        "url": "https://github.com/openhackai/OpenHack",
+        "description": "The #1 Open Source Pentest Harness",
+        "language": "TypeScript",
+        "stars_total": 5665,
+        "forks_total": 846,
+        "stars_period": 821,
+        "description_ko": "오픈소스 침투 테스트(펜테스트)를 위한 하네스 도구입니다."
+      },
+      {
+        "repo": "MengTo/Skills",
+        "url": "https://github.com/MengTo/Skills",
+        "description": "Agent skills for designers and builders using Codex, Claude, Cursor, and other AI coding agents. At DesignCode, I teach courses on using AI tools to build apps and games.",
+        "language": "HTML",
+        "stars_total": 13598,
+        "forks_total": 1418,
+        "stars_period": 571,
+        "description_ko": "Codex, Claude, Cursor 등 AI 코딩 에이전트를 활용하는 디자이너와 빌더를 위한 에이전트 스킬 모음입니다."
+      }
+    ],
+    "weekly": [
+      {
+        "repo": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars_total": 11422,
+        "forks_total": 708,
+        "stars_period": 8028,
+        "description_ko": "코드로 시네마틱 런칭 영상과 모션 디자인을 만들며, 코딩 에이전트가 이를 연출합니다."
+      },
+      {
+        "repo": "openai/plugins",
+        "url": "https://github.com/openai/plugins",
+        "description": "OpenAI Plugins",
+        "language": "JavaScript",
+        "stars_total": 12919,
+        "forks_total": 1506,
+        "stars_period": 3920,
+        "description_ko": "OpenAI 플러그인과 관련된 저장소입니다."
+      },
+      {
+        "repo": "shanraisshan/claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "stars_total": 75400,
+        "forks_total": 7297,
+        "stars_period": 5211,
+        "description_ko": "바이브 코딩에서 에이전트 기반 엔지니어링으로 나아가는 과정을 다루며, Claude Code를 더 잘 쓰기 위한 모범 사례를 소개합니다."
+      },
+      {
+        "repo": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars_total": 23091,
+        "forks_total": 3922,
+        "stars_period": 7614,
+        "description_ko": "레드팀을 위한 자율 해킹 에이전트 도구입니다."
+      },
+      {
+        "repo": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "stars_total": 12494,
+        "forks_total": 1311,
+        "stars_period": 1383,
+        "description_ko": "AI 학습과 추론 작업에서 발생하는 문제를 해결하기 위해 설계된 고성능 분산 파일 시스템입니다."
+      },
+      {
+        "repo": "danieldaeschle/rusty-teams",
+        "url": "https://github.com/danieldaeschle/rusty-teams",
+        "description": "A fast, native Microsoft Teams chat client.",
+        "language": "Rust",
+        "stars_total": 3841,
+        "forks_total": 418,
+        "stars_period": 2253,
+        "description_ko": "빠르고 네이티브한 Microsoft Teams 채팅 클라이언트입니다."
+      },
+      {
+        "repo": "Ray-lea/Argus",
+        "url": "https://github.com/Ray-lea/Argus",
+        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "stars_total": 34429,
+        "forks_total": 1124,
+        "stars_period": 11708,
+        "description_ko": "Rust와 GPUI Kit으로 만든 현대적인 Windows용 작업 관리자입니다. 시스템의 프로세스와 리소스 사용 상황을 확인하고 관리할 수 있습니다."
+      },
+      {
+        "repo": "google-gemini/gemini-skills",
+        "url": "https://github.com/google-gemini/gemini-skills",
+        "description": "Skills for the Gemini API, SDK and model/agent interactions",
+        "language": "Python",
+        "stars_total": 7869,
+        "forks_total": 777,
+        "stars_period": 2379,
+        "description_ko": "Gemini API, SDK, 그리고 모델 및 에이전트와의 상호작용에 사용하는 스킬(기능) 모음입니다."
+      },
+      {
+        "repo": "twobirdsfly/Hentai-Park",
+        "url": "https://github.com/twobirdsfly/Hentai-Park",
+        "description": "跨平台成人内容聚合客户端：图集、视频、音声、小说与游戏资源，支持聚合搜索、排行榜、阅读播放、订阅追更、离线下载与隐私保护 | Cross-platform adult content client for images, videos, asmr, novels and game resources; unified search, rankings, reading, playback, subscriptions, offline downloads and privacy controls",
+        "language": "TypeScript",
+        "stars_total": 24866,
+        "forks_total": 2413,
+        "stars_period": 7768,
+        "description_ko": "이미지, 영상, ASMR, 소설, 게임 자료를 한곳에서 모아 보는 크로스플랫폼 성인 콘텐츠 클라이언트입니다. 통합 검색, 순위, 읽기·재생, 구독, 오프라인 다운로드와 개인정보 보호 기능을 제공합니다."
+      },
+      {
+        "repo": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "stars_total": 13735,
+        "forks_total": 1030,
+        "stars_period": 2823,
+        "description_ko": "개인 회의를 위한 오픈소스 로컬 우선 AI 메모장입니다. 봇 없이 로컬 SQLite에 저장되며, BYOK를 지원하고 Granola의 네이티브 Rust/GPUI 대안입니다."
+      }
+    ]
+  }
+}

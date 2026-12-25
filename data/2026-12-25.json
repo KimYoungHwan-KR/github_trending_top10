@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-25",
+  "captured_at": "2026-12-26T04:27:41+09:00",
+  "source": "https://github.com/trending",
+  "lists": {
+    "daily": [
+      {
+        "repo": "ccch1mneyyy/dsh-Go",
+        "url": "https://github.com/ccch1mneyyy/dsh-Go",
+        "description": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+        "language": "Dart",
+        "stars_total": 77406,
+        "forks_total": 3213,
+        "stars_period": 2386,
+        "description_ko": "DeepSeek, Claude Code, Codex 등 여러 AI 에이전트를 휴대폰 안에서 실행하고, 휴대폰으로 내 컴퓨터를 원격 조작할 수 있게 해주는 프로젝트입니다."
+      },
+      {
+        "repo": "google-gemini/demolab",
+        "url": "https://github.com/google-gemini/demolab",
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "stars_total": 10062,
+        "forks_total": 631,
+        "stars_period": 882,
+        "description_ko": "Gemini 모델 데모를 만들고 재현하는 데 사용하는 스킬, 프롬프트, 스크립트를 모아 둔 저장소입니다."
+      },
+      {
+        "repo": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "stars_total": 61201,
+        "forks_total": 4735,
+        "stars_period": 455,
+        "description_ko": "알리바바 규모에서 검증된 코드 리뷰 도구로, 규칙 기반 파이프라인과 LLM 에이전트를 결합해 줄 단위 주석과 NPE, 스레드 안전성, XSS, SQL 인젝션 등을 점검하는 다국어 규칙셋을 제공합니다."
+      },
+      {
+        "repo": "mlflow/mlflow",
+        "url": "https://github.com/mlflow/mlflow",
+        "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
+        "language": "Python",
+        "stars_total": 30249,
+        "forks_total": 6842,
+        "stars_period": 95,
+        "description_ko": "에이전트, LLM, ML 모델을 위한 오픈소스 AI 엔지니어링 플랫폼으로, 운영 중인 AI 애플리케이션을 디버깅, 평가, 모니터링, 최적화하고 비용과 모델·데이터 접근을 관리할 수 있게 해줍니다."
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "stars_total": 171527,
+        "forks_total": 17852,
+        "stars_period": 1963,
+        "description_ko": "여러 플랫폼에서 전문적인 UI/UX를 만들 수 있도록 디자인 지식을 제공하는 AI 스킬입니다."
+      },
+      {
+        "repo": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars_total": 11276,
+        "forks_total": 1052,
+        "stars_period": 1522,
+        "description_ko": "웹사이트를 분석해 타입이 지정된 API 클라이언트로 바꿔주는 도구입니다. Claude Code, Codex, Cursor, OpenCode와 함께 사용할 수 있습니다."
+      },
+      {
+        "repo": "Gamer92000/echo-dot-assist",
+        "url": "https://github.com/Gamer92000/echo-dot-assist",
+        "description": "Turn Amazon Echos (Echo Dot 3, Echo Dot 2, Echo 2) into local Home Assistant voice satellites. Keeps Amazon's mic processing and wake word engine, replaces Alexa with a small C daemon speaking ESPHome or Wyoming. Multiroom music via Music Assistant, Bluetooth speaker and proxy, no cloud.",
+        "language": "C",
+        "stars_total": 3673,
+        "forks_total": 335,
+        "stars_period": 293,
+        "description_ko": "Amazon Echo 기기를 로컬 Home Assistant 음성 위성으로 바꿔주는 프로젝트입니다. Alexa 대신 작은 C 데몬을 사용하며 클라우드 없이 동작하고, 여러 방 음악 재생과 블루투스 스피커도 지원합니다."
+      },
+      {
+        "repo": "ccch1mneyyy/dsh-TUI",
+        "url": "https://github.com/ccch1mneyyy/dsh-TUI",
+        "description": "DSH's officially top-recommended TUI plugin — high performance, low overhead, cute pixel whale, smooth mouse interaction. One-command install via npm. / DSH 官方首推的 TUI 插件，高性能低占用，可爱像素鲸鱼，流畅鼠标交互，npm 一键安装",
+        "language": "TypeScript",
+        "stars_total": 9609,
+        "forks_total": 466,
+        "stars_period": 55,
+        "description_ko": "DSH의 공식 추천 TUI 플러그인으로, 가볍고 빠르며 픽셀 고래 디자인과 부드러운 마우스 조작을 제공합니다. npm으로 한 번에 설치할 수 있습니다."
+      },
+      {
+        "repo": "pydantic/monty",
+        "url": "https://github.com/pydantic/monty",
+        "description": "A secure Python sandbox, written in Rust, for code written by AI.",
+        "language": "Rust",
+        "stars_total": 10149,
+        "forks_total": 602,
+        "stars_period": 281,
+        "description_ko": "AI가 작성한 코드를 안전하게 실행하기 위한 Rust로 만든 Python 샌드박스입니다."
+      },
+      {
+        "repo": "armanlife/arman-vpn-client",
+        "url": "https://github.com/armanlife/arman-vpn-client",
+        "description": "Unofficial Firefox VPN client for Android, Windows, macOS, and Linux. Works with your Mozilla account.",
+        "language": "Go",
+        "stars_total": 2390,
+        "forks_total": 151,
+        "stars_period": 396,
+        "description_ko": "Android, Windows, macOS, Linux에서 쓸 수 있는 비공식 Firefox VPN 클라이언트입니다. Mozilla 계정으로 사용합니다."
+      }
+    ],
+    "weekly": [
+      {
+        "repo": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars_total": 12801,
+        "forks_total": 797,
+        "stars_period": 9476,
+        "description_ko": "코드로 시네마틱 런칭 영상과 모션 디자인을 만들며, 코딩 에이전트가 연출합니다."
+      },
+      {
+        "repo": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "stars_total": 12795,
+        "forks_total": 1342,
+        "stars_period": 2094,
+        "description_ko": "AI 학습과 추론 작업의 어려움을 해결하기 위해 설계된 고성능 분산 파일 시스템입니다."
+      },
+      {
+        "repo": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars_total": 11276,
+        "forks_total": 1052,
+        "stars_period": 3416,
+        "description_ko": "웹사이트를 분석해 타입이 지정된 API 클라이언트로 바꿔주는 도구입니다. Claude Code, Codex, Cursor, OpenCode와 함께 사용할 수 있습니다."
+      },
+      {
+        "repo": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "stars_total": 14436,
+        "forks_total": 1060,
+        "stars_period": 3757,
+        "description_ko": "비공개 회의를 위한 오픈소스 로컬 우선 AI 메모장입니다. 봇 없이 로컬 SQLite를 사용하고, BYOK를 지원하며, Granola의 Rust/GPUI 기반 대안입니다."
+      },
+      {
+        "repo": "shanraisshan/claude-code-best-practice",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice",
+        "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+        "language": "HTML",
+        "stars_total": 75860,
+        "forks_total": 7334,
+        "stars_period": 3798,
+        "description_ko": "바이브 코딩에서 에이전틱 엔지니어링까지, 실천을 통해 Claude를 완벽하게 만드는 방법을 다룹니다."
+      },
+      {
+        "repo": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "description": "the LLM vulnerability scanner",
+        "language": "Python",
+        "stars_total": 13200,
+        "forks_total": 1942,
+        "stars_period": 2487,
+        "description_ko": "LLM 취약점을 점검하는 스캐너입니다."
+      },
+      {
+        "repo": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "stars_total": 43704,
+        "forks_total": 6863,
+        "stars_period": 3183,
+        "description_ko": "개인용 트레이딩 에이전트입니다. 사용자의 투자나 거래를 도와주는 AI 에이전트 프로젝트로 보입니다."
+      },
+      {
+        "repo": "Ray-lea/Argus",
+        "url": "https://github.com/Ray-lea/Argus",
+        "description": "现代 Windows 任务管理器 · A modern task manager for Windows, built with Rust and GPUI Kit.",
+        "language": "Rust",
+        "stars_total": 37190,
+        "forks_total": 1210,
+        "stars_period": 11887,
+        "description_ko": "Rust와 GPUI Kit으로 만든 현대적인 Windows 작업 관리자입니다. 컴퓨터에서 실행 중인 프로그램과 프로세스를 확인하고 관리할 수 있습니다."
+      },
+      {
+        "repo": "immich-app/immich",
+        "url": "https://github.com/immich-app/immich",
+        "description": "High performance self-hosted photo and video management solution.",
+        "language": "TypeScript",
+        "stars_total": 124054,
+        "forks_total": 8088,
+        "stars_period": 2210,
+        "description_ko": "고성능 셀프 호스팅 사진 및 동영상 관리 솔루션입니다. 자신의 서버에 설치해 사진과 영상을 정리하고 보관할 수 있습니다."
+      },
+      {
+        "repo": "anomalyco/rune",
+        "url": "https://github.com/anomalyco/rune",
+        "description": "Rune: Native UI framework",
+        "language": "Rust",
+        "stars_total": 14633,
+        "forks_total": 675,
+        "stars_period": 3444,
+        "description_ko": "네이티브 UI 프레임워크입니다. 네이티브 사용자 인터페이스를 만들 때 사용하는 개발 도구로 보입니다."
+      }
+    ]
+  }
+}

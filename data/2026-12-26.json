@@ -1,0 +1,211 @@
+{
+  "date": "2026-12-26",
+  "captured_at": "2026-12-27T03:20:53+09:00",
+  "source": "https://github.com/trending",
+  "lists": {
+    "daily": [
+      {
+        "repo": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "stars_total": 19315,
+        "forks_total": 2687,
+        "stars_period": 1295,
+        "description_ko": "AI를 활용해 나만의 뉴스 레이더를 만들어 주는 프로젝트입니다. 영어와 중국어로 된 일일 뉴스 브리핑을 생성합니다."
+      },
+      {
+        "repo": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+        "language": "Python",
+        "stars_total": 7892,
+        "forks_total": 756,
+        "stars_period": 519,
+        "description_ko": "요청을 2D 게임 아트로 바꿔 주는 에이전트 스킬입니다. 캐릭터, 동작, 맵은 물론 브라우저에서 플레이할 수 있는 완성된 게임까지 만들 수 있습니다."
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "stars_total": 172719,
+        "forks_total": 17933,
+        "stars_period": 1280,
+        "description_ko": "여러 플랫폼에서 전문적인 UI/UX를 만들 수 있도록 디자인 지식을 제공하는 AI 스킬입니다."
+      },
+      {
+        "repo": "google/or-tools",
+        "url": "https://github.com/google/or-tools",
+        "description": "Google's Operations Research tools:",
+        "language": "C++",
+        "stars_total": 15151,
+        "forks_total": 2664,
+        "stars_period": 247,
+        "description_ko": "구글의 운영 연구(Operations Research) 도구 모음입니다. 설명 정보가 짧아 세부 기능은 확인되지 않습니다."
+      },
+      {
+        "repo": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars_total": 12566,
+        "forks_total": 1160,
+        "stars_period": 1377,
+        "description_ko": "어떤 웹사이트든 역공학으로 분석해 타입이 지정된 API 클라이언트로 만들어 주는 도구입니다. Claude Code, Codex, Cursor, OpenCode와 함께 사용할 수 있습니다."
+      },
+      {
+        "repo": "anthropics/claude-code-action",
+        "url": "https://github.com/anthropics/claude-code-action",
+        "description": null,
+        "language": "TypeScript",
+        "stars_total": 10943,
+        "forks_total": 2416,
+        "stars_period": 251,
+        "description_ko": "설명 없음"
+      },
+      {
+        "repo": "thesysdev/openui",
+        "url": "https://github.com/thesysdev/openui",
+        "description": "The Open Standard for Generative UI",
+        "language": "TypeScript",
+        "stars_total": 26619,
+        "forks_total": 1743,
+        "stars_period": 910,
+        "description_ko": "생성형 UI(Generative UI)를 위한 오픈 표준입니다."
+      },
+      {
+        "repo": "alibaba/open-code-review",
+        "url": "https://github.com/alibaba/open-code-review",
+        "description": "Secure, fast, efficient, battle-tested at Alibaba's scale. Hybrid architecture code review tool: deterministic pipelines + LLM Agent, precise line-level comments, built-in multi-language ruleset (NPE, thread-safety, XSS, SQL injection), OpenAI & Anthropic compatible.",
+        "language": "Go",
+        "stars_total": 61759,
+        "forks_total": 4783,
+        "stars_period": 437,
+        "description_ko": "알리바바의 대규모 환경에서 검증된 코드 리뷰 도구로, 결정적 파이프라인과 LLM 에이전트를 결합해 줄 단위 댓글을 남깁니다. NPE, 스레드 안전성, XSS, SQL 인젝션 등 다국어 규칙을 내장하고 있습니다."
+      },
+      {
+        "repo": "google-gemini/demolab",
+        "url": "https://github.com/google-gemini/demolab",
+        "description": "Skills, prompts, and scripts used to build and reproduce Gemini model demos",
+        "language": "JavaScript",
+        "stars_total": 10676,
+        "forks_total": 661,
+        "stars_period": 736,
+        "description_ko": "Gemini 모델 데모를 만들고 재현하는 데 사용된 스킬, 프롬프트, 스크립트를 모아 둔 저장소입니다."
+      },
+      {
+        "repo": "future-agi/future-agi",
+        "url": "https://github.com/future-agi/future-agi",
+        "description": "Open-source, end-to-end platform for evaluating, observing, and improving LLM and AI agent applications. Tracing · Evals · Simulations · Datasets · Gateway · Guardrails. Self-hostable. Apache 2.0.",
+        "language": "Python",
+        "stars_total": 6341,
+        "forks_total": 795,
+        "stars_period": 698,
+        "description_ko": "LLM과 AI 에이전트 애플리케이션을 평가, 관찰, 개선하기 위한 오픈소스 플랫폼입니다. 트레이싱, 평가, 시뮬레이션, 데이터셋, 게이트웨이, 가드레일 기능을 제공하며 직접 호스팅할 수 있습니다."
+      }
+    ],
+    "weekly": [
+      {
+        "repo": "google/GNM",
+        "url": "https://github.com/google/GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "stars_total": 10115,
+        "forks_total": 933,
+        "stars_period": 7767,
+        "description_ko": "매개변수 기반 인체 모델과 인지 스택으로 구성된 오픈 생태계로, 첫 번째 모델은 GNM Head입니다."
+      },
+      {
+        "repo": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars_total": 13557,
+        "forks_total": 845,
+        "stars_period": 9306,
+        "description_ko": "코드로 만드는 시네마틱 런칭 영상과 모션 디자인으로, 코딩 에이전트가 연출합니다."
+      },
+      {
+        "repo": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars_total": 12566,
+        "forks_total": 1160,
+        "stars_period": 4978,
+        "description_ko": "어떤 웹사이트든 역공학으로 분석해 타입이 지정된 API 클라이언트로 만들어 주는 도구입니다. Claude Code, Codex, Cursor, OpenCode와 함께 사용할 수 있습니다."
+      },
+      {
+        "repo": "deepseek-ai/3FS",
+        "url": "https://github.com/deepseek-ai/3FS",
+        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
+        "language": "C++",
+        "stars_total": 12870,
+        "forks_total": 1347,
+        "stars_period": 2137,
+        "description_ko": "AI 학습과 추론 작업의 과제를 해결하도록 설계된 고성능 분산 파일 시스템입니다."
+      },
+      {
+        "repo": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "stars_total": 14633,
+        "forks_total": 1074,
+        "stars_period": 4169,
+        "description_ko": "사적인 회의를 위한 오픈소스 로컬 우선 AI 메모장입니다. 봇을 사용하지 않고 로컬 SQLite를 쓰며, BYOK를 지원하고 Granola의 네이티브 Rust/GPUI 대안입니다."
+      },
+      {
+        "repo": "NVIDIA/garak",
+        "url": "https://github.com/NVIDIA/garak",
+        "description": "the LLM vulnerability scanner",
+        "language": "Python",
+        "stars_total": 13325,
+        "forks_total": 1954,
+        "stars_period": 2675,
+        "description_ko": "LLM의 취약점을 점검하는 스캐너입니다."
+      },
+      {
+        "repo": "HKUDS/Vibe-Trading",
+        "url": "https://github.com/HKUDS/Vibe-Trading",
+        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "language": "Python",
+        "stars_total": 43894,
+        "forks_total": 6895,
+        "stars_period": 3482,
+        "description_ko": "개인용 트레이딩 에이전트 프로젝트입니다. AI 에이전트가 개인의 투자 및 거래를 도와주는 것을 목표로 합니다."
+      },
+      {
+        "repo": "sickn33/agentic-awesome-skills",
+        "url": "https://github.com/sickn33/agentic-awesome-skills",
+        "description": "3,967+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP and plugins.",
+        "language": "Python",
+        "stars_total": 55185,
+        "forks_total": 7902,
+        "stars_period": 3351,
+        "description_ko": "Claude Code, Codex, Cursor, Gemini CLI 등 여러 AI 에이전트에서 쓸 수 있는 3,967개 이상의 재사용 가능한 스킬 모음입니다. 로컬 카탈로그 탐색, 스킬 선택, 실행 계획 미리보기 기능을 제공하며 CLI, MCP, 플러그인 형태로 사용할 수 있습니다."
+      },
+      {
+        "repo": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "stars_total": 19315,
+        "forks_total": 2687,
+        "stars_period": 2685,
+        "description_ko": "AI를 활용해 나만의 뉴스 레이더를 만들어 주는 프로젝트입니다. 영어와 중국어로 된 일일 뉴스 브리핑을 생성합니다."
+      },
+      {
+        "repo": "immich-app/immich",
+        "url": "https://github.com/immich-app/immich",
+        "description": "High performance self-hosted photo and video management solution.",
+        "language": "TypeScript",
+        "stars_total": 124244,
+        "forks_total": 8105,
+        "stars_period": 2295,
+        "description_ko": "고성능 자체 호스팅 사진 및 동영상 관리 솔루션입니다. 사용자가 직접 서버에 설치해 사진과 영상을 관리할 수 있습니다."
+      }
+    ]
+  }
+}

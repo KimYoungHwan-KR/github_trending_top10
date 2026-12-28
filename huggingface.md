@@ -2,7 +2,7 @@
 
 # <img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" width="28" alt=""> Hugging Face Trending Top 10
 
-📅 **2026-12-27** 기준 · 🕙 수집 03:35 KST
+📅 **2026-12-29** 기준 · 🕙 수집 08:30 KST
 
 [![모델](https://img.shields.io/badge/%EB%AA%A8%EB%8D%B8-FF9D00?style=for-the-badge&logo=huggingface&logoColor=black)](#models) [![Spaces](https://img.shields.io/badge/Spaces-7c3aed?style=for-the-badge&logo=huggingface&logoColor=black)](#spaces) [![GitHub](https://img.shields.io/badge/GitHub-24292f?style=for-the-badge&logo=github&logoColor=white)](README.md)
 
@@ -17,67 +17,67 @@
 <details>
 <summary><h2>🤖 모델 (눌러서 펼치기)</h2></summary>
 
-순위는 **직전 기록(2026-12-26) 이후 늘어난 ❤️** 가 많은 순입니다.
+순위는 **직전 기록(2026-12-27) 이후 늘어난 ❤️** 가 많은 순입니다.
 
-### 🥇 [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR) 🆕
+### 🥇 [TelegramMessenger/TinyASR](https://huggingface.co/TelegramMessenger/TinyASR)
 
-> 약 30\~38 MiB 크기의 양자화(INT4) 모델을 사용하는 경량 음성 인식 라이브러리로, 75개 언어를 지원합니다. 모바일, 데스크톱, 브라우저(WebAssembly) 등 여러 기기에서 실행할 수 있습니다.
+> INT4로 양자화된 다국어 음성 인식 경량 라이브러리이자 모델 모음입니다. 75개 언어를 약 30\~38 MiB 크기로 지원하며, 모바일, 데스크톱, 브라우저(WebAssembly)에서 실행할 수 있습니다.
 
-<kbd>automatic-speech-recognition</kbd> <kbd>❤️ 491</kbd> <kbd>🔥 +254</kbd> <kbd>⬇️ 0</kbd>
+<kbd>automatic-speech-recognition</kbd> <kbd>❤️ 1,092</kbd> <kbd>🔥 +601</kbd> <kbd>⬇️ 0</kbd>
 
-### 🥈 [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
+### 🥈 [Lightricks/LTX-2.5](https://huggingface.co/Lightricks/LTX-2.5) 🆕
 
-> 사후 학습된 Qwen4-35B-A3B 모델의 가중치와 설정 파일을 담은 저장소입니다. Hugging Face Transformers, vLLM, SGLang 등 여러 추론 도구와 호환되며, 다중 토큰 예측 모듈이 개선되었습니다.
+> 설명 없음
 
-<kbd>image-text-to-text</kbd> <kbd>❤️ 11,926</kbd> <kbd>🔥 +141</kbd> <kbd>⬇️ 567,520</kbd> <kbd>📦 변환판 3개</kbd>
+<kbd>image-to-video</kbd> <kbd>❤️ 17,774</kbd> <kbd>🔥 +221</kbd> <kbd>⬇️ 3,805,272</kbd>
 
-### 🥉 [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)
+### 🥉 [Qwen/Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B)
 
-> 에이전트 작업과 코딩에 중점을 둔 300억 개 파라미터의 언어 모델입니다. 효율적인 로컬 실행과 더 긴 문맥 처리, 빠른 추론을 목표로 합니다.
+> Hugging Face Transformers 형식으로 제공되는 사후 학습된 Qwen4 모델의 가중치와 설정 파일입니다. Transformers, vLLM, SGLang 등과 호환되며, 특히 로컬 자체 호스팅 환경에서 효율적인 추론을 목표로 합니다.
 
-<kbd>image-text-to-text</kbd> <kbd>❤️ 2,129</kbd> <kbd>🔥 +137</kbd> <kbd>⬇️ 83,905</kbd> <kbd>📦 변환판 8개</kbd>
+<kbd>image-text-to-text</kbd> <kbd>❤️ 12,134</kbd> <kbd>🔥 +208</kbd> <kbd>⬇️ 582,664</kbd> <kbd>📦 변환판 3개</kbd>
 
-### `04` [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
+### `04` [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)
 
-> DeepSeek-V4.1-Flash를 개선한 버전으로, 여러 배 큰 오픈소스 모델과 비슷한 성능을 냅니다. 다만 주요 상용 모델보다는 아직 성능이 낮다고 설명합니다.
+> Loop Transformer 구조를 기반으로 한 플래그십 모델로, 2\~3T 파라미터급 모델에 견줄 지능을 목표로 합니다. 코드를 기반으로 여러 작업을 푸는 '일반화된 코딩'을 내세우며, SGLang, vLLM 등으로 로컬 배포할 수 있습니다.
 
-<kbd>image-text-to-text</kbd> <kbd>❤️ 5,283</kbd> <kbd>🔥 +116</kbd> <kbd>⬇️ 235,891</kbd> <kbd>📦 변환판 2개</kbd>
+<kbd>text-generation</kbd> <kbd>❤️ 1,194</kbd> <kbd>🔥 +171</kbd> <kbd>⬇️ 16,497</kbd>
 
-### `05` [zai-org/GLM-5.4](https://huggingface.co/zai-org/GLM-5.4)
+### `05` [meta-models/Muse-Glimmer-1.5-30B](https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B)
 
-> Loop Transformer 구조를 기반으로 한 GLM-5.4 플래그십 모델입니다. 코드를 기반으로 여러 작업을 해결하는 '일반화된 코딩'을 내세우며, 로컬 배포도 지원합니다.
+> 에이전트 워크플로와 코딩에 맞춰 설계된 300억 파라미터 언어 모델로, 전용 지각 인코더를 갖추고 있습니다. BF16 전정밀도 가중치로 제공되며, 효율적인 로컬 배포에 중점을 둔 Apache 2.0 라이선스 모델입니다.
 
-<kbd>text-generation</kbd> <kbd>❤️ 1,023</kbd> <kbd>🔥 +106</kbd> <kbd>⬇️ 14,124</kbd>
+<kbd>image-text-to-text</kbd> <kbd>❤️ 2,279</kbd> <kbd>🔥 +150</kbd> <kbd>⬇️ 90,848</kbd> <kbd>📦 변환판 5개</kbd>
 
-### `06` [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash) 🆕
+### `06` [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
 
-> 텍스트, 이미지, 영상을 입력받는 멀티모달 전문가 혼합 모델로, 총 560B 파라미터 중 토큰당 25B가 활성화됩니다. 100만 토큰 컨텍스트를 지원하며, 과학적 추론과 복잡한 작업 자동화 능력을 개선했습니다.
+> 전체 95.2B, 활성 6.7B 파라미터를 가진 MoE(전문가 혼합) 방식의 Mistral 5 Nano 프리뷰 모델입니다. 단일 GPU에서 서비스할 수 있을 만큼 작고, 100만 토큰 컨텍스트와 텍스트·이미지 입력을 지원합니다.
 
-<kbd>image-text-to-text</kbd> <kbd>❤️ 416</kbd> <kbd>🔥 +100</kbd> <kbd>⬇️ 2,934</kbd>
+<kbd>image-text-to-text</kbd> <kbd>❤️ 3,060</kbd> <kbd>🔥 +148</kbd> <kbd>⬇️ 55,069</kbd> <kbd>📦 변환판 2개</kbd>
 
-### `07` [mistralai/NemoChonk-Nano-95B-A7B-Preview](https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview)
+### `07` [deepseek-ai/DeepSeek-V4.1-Flash-1214](https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214)
 
-> 전체 950억 개 파라미터 중 67억 개만 활성화되는 혼합 전문가(MoE) 모델의 프리뷰 버전입니다. GPU 한 장에서 실행할 수 있고, 100만 토큰 문맥과 텍스트·이미지 입력을 지원합니다.
+> DeepSeek-V4.1-Flash를 개선한 모델로, 여러 벤치마크에서 자신보다 몇 배 큰 오픈소스 모델과 비슷한 성능을 보입니다. 터미널 작업, 코딩 에이전트, 연구 수학 문제 등에서 성능을 평가한 결과가 포함되어 있습니다.
 
-<kbd>image-text-to-text</kbd> <kbd>❤️ 2,912</kbd> <kbd>🔥 +99</kbd> <kbd>⬇️ 52,407</kbd> <kbd>📦 변환판 2개</kbd>
+<kbd>image-text-to-text</kbd> <kbd>❤️ 5,424</kbd> <kbd>🔥 +141</kbd> <kbd>⬇️ 246,100</kbd> <kbd>📦 변환판 2개</kbd>
 
-### `08` [nvidia/Nemotron-Labs-Cascade-3-30B-A3B](https://huggingface.co/nvidia/Nemotron-Labs-Cascade-3-30B-A3B)
+### `08` [inclusionAI/Ling-3.3-flash](https://huggingface.co/inclusionAI/Ling-3.3-flash)
 
-> 30B 규모의 전문가 혼합(MoE) 모델로, 추론 시 활성 파라미터는 3B입니다. 약 100만 개의 환경과 과제로 학습되어 에이전트 방식의 코딩 성능이 뛰어나다고 소개합니다.
+> 텍스트, 이미지, 영상을 입력받는 멀티모달 전문가 혼합(MoE) 모델로, 전체 560B 파라미터 중 토큰당 25B를 사용합니다. 과학적 추론, 복잡한 작업 자동화, 문서 이해와 사실성에서 성능이 향상되었다고 설명합니다.
 
-<kbd>text-generation</kbd> <kbd>❤️ 1,195</kbd> <kbd>🔥 +84</kbd> <kbd>⬇️ 22,136</kbd>
+<kbd>image-text-to-text</kbd> <kbd>❤️ 504</kbd> <kbd>🔥 +88</kbd> <kbd>⬇️ 4,141</kbd>
 
-### `09` [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
+### `09` [tencent/Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash)
 
-> 텍스트와 이미지를 입력받아 텍스트를 생성하는 범용 멀티모달 모델입니다. 에이전트, 코딩 어시스턴트, 챗봇 등 AI 애플리케이션을 만드는 개발자를 위해 오픈 웨이트로 공개되었습니다.
+> 텍스트와 이미지를 입력받아 텍스트를 생성하는 비용 효율적인 Hy 시리즈 모델입니다. 최대 100만 토큰의 문맥을 지원하며, 추론 가속, 양자화, 배포 방법 등의 사용 안내를 담고 있습니다.
 
-<kbd>image-text-to-text</kbd> <kbd>❤️ 4,947</kbd> <kbd>🔥 +53</kbd> <kbd>⬇️ 504,310</kbd> <kbd>📦 변환판 1개</kbd>
+<kbd>image-text-to-text</kbd> <kbd>❤️ 520</kbd> <kbd>🔥 +85</kbd> <kbd>⬇️ 7,959</kbd>
 
-### `10` [tencent/Hy4.1-flash](https://huggingface.co/tencent/Hy4.1-flash)
+### `10` [thinkingmachines/Inkling-2-Mini](https://huggingface.co/thinkingmachines/Inkling-2-Mini)
 
-> 총 220B 파라미터(토큰당 활성 12B)를 가진 비용 효율적인 모델로, 텍스트와 이미지 입력을 받아 텍스트를 생성합니다. 최대 100만 토큰의 컨텍스트 윈도우를 지원합니다.
+> 텍스트와 이미지를 입력받아 텍스트를 생성하는 범용 멀티모달 모델입니다. 개발자가 챗봇, 코딩 보조, 에이전트 등 AI 앱을 만들 때 쓰도록 오픈 웨이트로 공개되었습니다.
 
-<kbd>image-text-to-text</kbd> <kbd>❤️ 435</kbd> <kbd>🔥 +47</kbd> <kbd>⬇️ 6,320</kbd>
+<kbd>image-text-to-text</kbd> <kbd>❤️ 5,018</kbd> <kbd>🔥 +71</kbd> <kbd>⬇️ 484,567</kbd> <kbd>📦 변환판 1개</kbd>
 
 </details>
 
@@ -88,67 +88,67 @@
 <details>
 <summary><h2>🚀 Spaces (눌러서 펼치기)</h2></summary>
 
-순위는 **직전 기록(2026-12-26) 이후 늘어난 ❤️** 가 많은 순입니다.
+순위는 **직전 기록(2026-12-27) 이후 늘어난 ❤️** 가 많은 순입니다.
 
 ### 🥇 [OpenEvals/local-llm-leaderboard](https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard)
 
-> 오픈 모델의 양자화 버전과 파인튜닝 버전을 에이전트 벤치마크에서 비교하는 로컬 LLM 리더보드입니다.
+> 오픈 모델의 양자화 버전과 파인튜닝 버전을 에이전트형 벤치마크로 비교하는 로컬 LLM 리더보드입니다.
 
-<kbd>❤️ 1,286</kbd> <kbd>🔥 +123</kbd>
+<kbd>❤️ 1,458</kbd> <kbd>🔥 +172</kbd>
 
 ### 🥈 [Poij3012/Myspace](https://huggingface.co/spaces/Poij3012/Myspace)
 
-> 검열이 없는 Qwen-Image-2.1 모델로 이미지를 생성하고 편집할 수 있는 도구입니다.
+> 검열이 없는 Qwen-Image-2.1 모델로 이미지를 생성하고 편집할 수 있는 프로젝트입니다.
 
-<kbd>❤️ 278</kbd> <kbd>🔥 +42</kbd>
+<kbd>❤️ 345</kbd> <kbd>🔥 +67</kbd>
 
 ### 🥉 [Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora](https://huggingface.co/spaces/Ridinthatjawn/Wan_2.2_I2V_14B_Custom_Lora)
 
-> Wan2.2 14B 모델에 커스텀 LoRA를 적용해 이미지-비디오를 생성하는 도구로, 빠른 옵션과 ZeroGPU 비용, 설정 프로필을 제공합니다.
+> Wan2.2 14B 모델용 커스텀 LoRA로, 빠른 옵션, ZeroGPU 비용, 설정 프로필을 제공합니다.
 
-<kbd>❤️ 316</kbd> <kbd>🔥 +29</kbd>
+<kbd>❤️ 351</kbd> <kbd>🔥 +35</kbd>
 
-### `04` [gabrielpor/pi-H3ROS](https://huggingface.co/spaces/gabrielpor/pi-H3ROS)
+### `04` [hugging-apps/bfs-best-face-swap](https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap)
 
-> Minimax H3 비디오를 VAE 디코더 없이 2\~4단계만에 생성하는 pi-H3 MysticXXX\_MMH3-V5 프로젝트입니다.
+> BFS LoRA를 Qwen-Image-2.1(+turbo)에 적용해 머리 전체를 교체하는 얼굴 교체 도구입니다.
 
-<kbd>❤️ 104</kbd> <kbd>🔥 +27</kbd>
+<kbd>❤️ 1,594</kbd> <kbd>🔥 +30</kbd>
 
-### `05` [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard)
+### `05` [gabrielpor/pi-H3ROS](https://huggingface.co/spaces/gabrielpor/pi-H3ROS)
 
-> 모델에 어떤 코딩 에이전트 하네스를 써야 하는지 비교해 보여주는 리더보드입니다.
+> MysticXXX\_MMH3-V5 모델을 사용해 Minimax H3 영상을 2\~4단계 만에, VAE 디코더 없이 만드는 프로젝트입니다.
 
-<kbd>❤️ 1,124</kbd> <kbd>🔥 +24</kbd>
+<kbd>❤️ 131</kbd> <kbd>🔥 +27</kbd>
 
-### `06` [hugging-apps/bfs-best-face-swap](https://huggingface.co/spaces/hugging-apps/bfs-best-face-swap)
+### `06` [harness-hub/harness-leaderboard](https://huggingface.co/spaces/harness-hub/harness-leaderboard)
 
-> BFS LoRA를 사용해 Qwen-Image-2.1 모델로 얼굴(머리)을 바꿔 합성하는 도구입니다.
+> 모델에 맞는 코딩 에이전트 하네스를 고를 수 있도록 여러 하네스의 성능을 비교하는 리더보드입니다.
 
-<kbd>❤️ 1,564</kbd> <kbd>🔥 +17</kbd>
+<kbd>❤️ 1,145</kbd> <kbd>🔥 +21</kbd>
 
 ### `07` [PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental](https://huggingface.co/spaces/PGausL/Qwen-Image-Edit-Rapid-AIO-Loras-Experimental)
 
-> Qwen 이미지 편집용 QIE-2511 Rapid-AIO LoRA 모음을 빠르게 체험해 볼 수 있도록 만든 실험적 데모입니다.
+> Qwen Image Edit용 LoRA 모음 중 QIE-2511 Rapid-AIO LoRA를 빠르게 써 볼 수 있도록 만든 실험적 데모입니다.
 
-<kbd>❤️ 111</kbd> <kbd>🔥 +10</kbd>
+<kbd>❤️ 130</kbd> <kbd>🔥 +19</kbd>
 
-### `08` [facebook/ActionMeshV2](https://huggingface.co/spaces/facebook/ActionMeshV2)
+### `08` [neuphonic/neutts-mini-1](https://huggingface.co/spaces/neuphonic/neutts-mini-1) 🆕
 
-> 비디오로부터 애니메이션이 적용된 3D 메쉬를 생성하는 프로젝트입니다.
+> 아홉 개 언어로 빠르게 음성을 합성하며, 단어별 타이밍 정보를 함께 제공하는 TTS 모델입니다.
 
-<kbd>❤️ 142</kbd> <kbd>🔥 +8</kbd>
+<kbd>❤️ 70</kbd> <kbd>🔥 +18</kbd>
 
 ### `09` [HuggingFaceTB/smol-training-playbook](https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook)
 
-> 세계적 수준의 대규모 언어 모델(LLM)을 만드는 데 필요한 학습 노하우를 정리한 가이드입니다.
+> 세계 수준의 LLM을 만드는 비결을 정리한 학습 안내서입니다.
 
-<kbd>❤️ 3,583</kbd> <kbd>🔥 +7</kbd>
+<kbd>❤️ 3,596</kbd> <kbd>🔥 +13</kbd>
 
-### `10` [Amazon-FAR/Ora](https://huggingface.co/spaces/Amazon-FAR/Ora)
+### `10` [facebook/ActionMeshV2](https://huggingface.co/spaces/facebook/ActionMeshV2)
 
-> 설명 없음
+> 영상에서 움직이는 3D 메시(애니메이션 모델)를 생성하는 프로젝트입니다.
 
-<kbd>❤️ 110</kbd> <kbd>🔥 +4</kbd>
+<kbd>❤️ 148</kbd> <kbd>🔥 +6</kbd>
 
 </details>
 

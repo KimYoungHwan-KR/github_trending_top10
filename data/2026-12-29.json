@@ -1,6 +1,6 @@
 {
   "date": "2026-12-29",
-  "captured_at": "2026-12-29T08:30:07+09:00",
+  "captured_at": "2026-12-30T05:56:52+09:00",
   "source": "https://github.com/trending",
   "lists": {
     "daily": [
@@ -9,100 +9,100 @@
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars_total": 10659,
-        "forks_total": 922,
-        "stars_period": 1490,
-        "description_ko": "캐릭터, 동작, 맵 같은 2D 게임 아트를 요청으로부터 만들어 주는 에이전트 스킬이며, 이제는 브라우저에서 플레이할 수 있는 완성된 게임까지 만들어 줍니다."
-      },
-      {
-        "repo": "Thysrael/Horizon",
-        "url": "https://github.com/Thysrael/Horizon",
-        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
-        "language": "Python",
-        "stars_total": 22616,
-        "forks_total": 2959,
-        "stars_period": 1851,
-        "description_ko": "AI로 구축하는 개인 맞춤형 뉴스 레이더로, 불필요한 정보는 줄이고 핵심 정보에 집중하도록 도와줍니다."
-      },
-      {
-        "repo": "thisnick/agent-wechat",
-        "url": "https://github.com/thisnick/agent-wechat",
-        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
-        "language": "Rust",
-        "stars_total": 3462,
-        "forks_total": 1559,
-        "stars_period": 873,
-        "description_ko": "데스크톱, CLI, API 및 AI 에이전트(OpenClaw)를 위한 오픈 소스 위챗 클라이언트 대안입니다."
+        "stars_total": 12827,
+        "forks_total": 1062,
+        "stars_period": 2028,
+        "description_ko": "요청을 받아 캐릭터, 동작, 맵 등 2D 게임 아트를 만들어 주는 에이전트 스킬입니다. 브라우저에서 바로 플레이할 수 있는 게임 전체도 만들 수 있습니다."
       },
       {
         "repo": "BitterSecurity/Decepticon",
         "url": "https://github.com/BitterSecurity/Decepticon",
         "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars_total": 28143,
-        "forks_total": 4945,
-        "stars_period": 1547,
-        "description_ko": "레드 팀을 위한 자율 해킹 에이전트입니다."
+        "stars_total": 30110,
+        "forks_total": 5304,
+        "stars_period": 2514,
+        "description_ko": "레드팀을 위한 자율 해킹 에이전트입니다."
       },
       {
-        "repo": "NVIDIA/warp",
-        "url": "https://github.com/NVIDIA/warp",
-        "description": "A Python framework for GPU-accelerated simulation, robotics, and machine learning.",
+        "repo": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "stars_total": 8671,
-        "forks_total": 866,
-        "stars_period": 680,
-        "description_ko": "GPU 가속 시뮬레이션, 로보틱스, 머신러닝을 위한 Python 프레임워크입니다."
+        "stars_total": 23652,
+        "forks_total": 3060,
+        "stars_period": 1223,
+        "description_ko": "AI로 만드는 개인 뉴스 레이더로, 불필요한 소음은 줄이고 핵심 정보만 전해 줍니다."
       },
       {
-        "repo": "lusor-ai/lusor",
-        "url": "https://github.com/lusor-ai/lusor",
-        "description": "Bring agents to mobile. Deploy real iPhones and Android devices in the cloud at scale.",
+        "repo": "thisnick/agent-wechat",
+        "url": "https://github.com/thisnick/agent-wechat",
+        "description": "Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+        "language": "Rust",
+        "stars_total": 5059,
+        "forks_total": 2103,
+        "stars_period": 1875,
+        "description_ko": "데스크톱, CLI, API, AI 에이전트(OpenClaw)에서 쓸 수 있는 오픈소스 위챗 클라이언트 대안입니다."
+      },
+      {
+        "repo": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games as React and TypeScript, rendered on your own GPU. Rust + Bevy, macOS, Linux and Windows.",
         "language": "TypeScript",
-        "stars_total": 2568,
-        "forks_total": 396,
-        "stars_period": 922,
-        "description_ko": "실제 iPhone과 Android 기기를 클라우드에서 대규모로 배포해, AI 에이전트가 모바일 환경에서 작동할 수 있게 해주는 프로젝트입니다."
+        "stars_total": 7594,
+        "forks_total": 586,
+        "stars_period": 222,
+        "description_ko": "AI에게 원하는 것을 말하면 영상, 모션 그래픽, 3D, 게임을 React와 TypeScript로 만들어 내 GPU에서 렌더링해 주는 엔진입니다. Rust와 Bevy 기반이며 macOS, Linux, Windows를 지원합니다."
       },
       {
-        "repo": "google/or-tools",
-        "url": "https://github.com/google/or-tools",
-        "description": "Google's Operations Research tools:",
-        "language": "C++",
-        "stars_total": 16511,
-        "forks_total": 2798,
-        "stars_period": 604,
-        "description_ko": "구글이 만든 운영 연구(Operations Research) 도구 모음입니다. 설명이 중간에 끊겨 있어 구체적인 기능은 알 수 없습니다."
-      },
-      {
-        "repo": "yushui2022/Moltskin-Browser",
-        "url": "https://github.com/yushui2022/Moltskin-Browser",
-        "description": "Open-source anti-detect fingerprint browser built on patched Chromium — isolated profiles, proxies & local runtime for AI agents (Claude, GPT/Codex, Antigravity & MCP).",
-        "language": "Python",
-        "stars_total": 1670,
-        "forks_total": 284,
-        "stars_period": 532,
-        "description_ko": "패치된 Chromium 기반의 오픈소스 안티디텍트 지문 브라우저입니다. AI 에이전트를 위해 격리된 프로필, 프록시, 로컬 런타임을 제공합니다."
+        "repo": "infiniflow/ragflow",
+        "url": "https://github.com/infiniflow/ragflow",
+        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
+        "language": "Go",
+        "stars_total": 96596,
+        "forks_total": 11846,
+        "stars_period": 273,
+        "description_ko": "검색 증강 생성(RAG) 기술을 기반으로 한 엔진으로, 에이전트가 활용할 수 있는 컨텍스트 인프라로 발전한 프로젝트입니다."
       },
       {
         "repo": "Panniantong/Agent-Reach",
         "url": "https://github.com/Panniantong/Agent-Reach",
         "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "stars_total": 128579,
-        "forks_total": 11596,
-        "stars_period": 2228,
-        "description_ko": "AI 에이전트가 인터넷 전체를 보고 검색할 수 있게 해주는 프로젝트입니다. 하나의 CLI로 Twitter, Reddit, YouTube, GitHub, Bilibili, 샤오홍슈를 API 비용 없이 읽고 검색할 수 있습니다."
+        "stars_total": 130099,
+        "forks_total": 11682,
+        "stars_period": 1682,
+        "description_ko": "AI 에이전트가 인터넷 전체를 보고 검색할 수 있게 해 주는 도구입니다. 하나의 CLI로 트위터, 레딧, 유튜브, 깃허브 등의 콘텐츠를 읽고 검색하며 API 비용이 들지 않습니다."
       },
       {
-        "repo": "opendatalab/MinerU",
-        "url": "https://github.com/opendatalab/MinerU",
-        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
-        "language": "Python",
-        "stars_total": 88277,
-        "forks_total": 7161,
-        "stars_period": 1076,
-        "description_ko": "PDF나 Office 문서 같은 복잡한 문서를 LLM이 활용할 수 있는 markdown이나 JSON으로 변환해 줍니다. 에이전트 워크플로에 쓰기 좋습니다."
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars_total": 360617,
+        "forks_total": 30519,
+        "stars_period": 1073,
+        "description_ko": "실제 엔지니어를 위한 스킬 모음으로, 개발자가 자신의 .agents 디렉터리에서 직접 가져와 공개한 것입니다."
+      },
+      {
+        "repo": "pbakaus/impeccable",
+        "url": "https://github.com/pbakaus/impeccable",
+        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+        "language": "Rust",
+        "stars_total": 132880,
+        "forks_total": 8144,
+        "stars_period": 528,
+        "description_ko": "코딩 에이전트를 위한 디자인 어휘 도구입니다. 디자인 방향을 조정하고 검토하며, AI가 만든 어색한 결과물이 배포되기 전에 걸러낼 수 있게 도와줍니다."
+      },
+      {
+        "repo": "HeyPuter/everything",
+        "url": "https://github.com/HeyPuter/everything",
+        "description": "We're rebuilding and open-sourcing the world’s software from scratch.",
+        "language": "JavaScript",
+        "stars_total": 17226,
+        "forks_total": 1667,
+        "stars_period": 865,
+        "description_ko": "세상의 소프트웨어를 처음부터 다시 만들고 오픈소스로 공개하는 프로젝트입니다."
       }
     ],
     "weekly": [
@@ -111,100 +111,100 @@
         "url": "https://github.com/Thysrael/Horizon",
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "stars_total": 22614,
-        "forks_total": 2959,
-        "stars_period": 4365,
-        "description_ko": "AI로 구축하는 개인 맞춤형 뉴스 레이더로, 불필요한 정보는 줄이고 핵심 정보에 집중하도록 도와줍니다."
+        "stars_total": 23652,
+        "forks_total": 3060,
+        "stars_period": 6163,
+        "description_ko": "AI로 만드는 개인 뉴스 레이더로, 불필요한 소음은 줄이고 핵심 정보만 전해 줍니다."
       },
       {
-        "repo": "google/GNM",
-        "url": "https://github.com/google/GNM",
-        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "repo": "NVIDIA/NOCA",
+        "url": "https://github.com/NVIDIA/NOCA",
+        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
         "language": "Python",
-        "stars_total": 11028,
-        "forks_total": 1019,
-        "stars_period": 6797,
-        "description_ko": "구글이 공개한 매개변수 기반 인체 모델과 인식 기술 생태계로, 첫 번째 결과물은 GNM Head입니다."
+        "stars_total": 14461,
+        "forks_total": 1303,
+        "stars_period": 7304,
+        "description_ko": "데스크톱, 브라우저, 터미널 작업을 격리된 대상 머신에서 수행하는 컴퓨터 사용 에이전트이자 CLI입니다."
       },
       {
         "repo": "kalil0321/reverse-api-engineer",
         "url": "https://github.com/kalil0321/reverse-api-engineer",
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
-        "stars_total": 14670,
-        "forks_total": 1374,
-        "stars_period": 7331,
-        "description_ko": "웹사이트를 역공학해서 타입이 지정된 API 클라이언트로 만들어 주는 도구입니다. Claude Code, Codex, Cursor, OpenCode와 함께 사용할 수 있습니다."
+        "stars_total": 15333,
+        "forks_total": 1439,
+        "stars_period": 7825,
+        "description_ko": "웹사이트를 분석해 타입이 지정된 API 클라이언트로 역공학하는 도구입니다. Claude Code, Codex, Cursor, OpenCode와 함께 작동합니다."
       },
       {
-        "repo": "Leonxlnx/cinetic",
-        "url": "https://github.com/Leonxlnx/cinetic",
-        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
-        "language": "TypeScript",
-        "stars_total": 15174,
-        "forks_total": 958,
-        "stars_period": 8024,
-        "description_ko": "코드로 시네마틱 런칭 영상과 모션 디자인을 만들어 주며, 코딩 에이전트가 연출합니다."
-      },
-      {
-        "repo": "deepseek-ai/3FS",
-        "url": "https://github.com/deepseek-ai/3FS",
-        "description": "A high-performance distributed file system designed to address the challenges of AI training and inference workloads.",
-        "language": "C++",
-        "stars_total": 13047,
-        "forks_total": 1368,
-        "stars_period": 2004,
-        "description_ko": "AI 학습과 추론 작업의 어려움을 해결하기 위해 설계된 고성능 분산 파일 시스템입니다."
-      },
-      {
-        "repo": "openhackai/OpenHack",
-        "url": "https://github.com/openhackai/OpenHack",
-        "description": "The #1 Open Source Pentest Harness",
-        "language": "TypeScript",
-        "stars_total": 6471,
-        "forks_total": 966,
-        "stars_period": 3707,
-        "description_ko": "1위 오픈소스 펜테스트 하네스입니다."
-      },
-      {
-        "repo": "fastrepl/anarlog",
-        "url": "https://github.com/fastrepl/anarlog",
-        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
-        "language": "Rust",
-        "stars_total": 15154,
-        "forks_total": 1106,
-        "stars_period": 3474,
-        "description_ko": "모임 내용을 개인적으로 보관하는 오픈소스 AI 메모 앱으로, 봇 없이 로컬 SQLite에 저장하며 사용자가 직접 API 키를 가져와 쓸 수 있습니다. Granola의 Rust/GPUI 기반 대안이라고 소개됩니다."
-      },
-      {
-        "repo": "HKUDS/Vibe-Trading",
-        "url": "https://github.com/HKUDS/Vibe-Trading",
-        "description": "\"Vibe-Trading: Your Personal Trading Agent\"",
+        "repo": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars_total": 44601,
-        "forks_total": 6979,
-        "stars_period": 3217,
-        "description_ko": "개인용 트레이딩 에이전트라고 소개되는 프로젝트입니다."
+        "stars_total": 12829,
+        "forks_total": 1062,
+        "stars_period": 3153,
+        "description_ko": "요청을 받아 캐릭터, 동작, 맵 등 2D 게임 아트를 만들어 주는 에이전트 스킬입니다. 브라우저에서 바로 플레이할 수 있는 게임 전체도 만들 수 있습니다."
       },
       {
         "repo": "hacksider/Deep-Live-Cam",
         "url": "https://github.com/hacksider/Deep-Live-Cam",
         "description": "real time face swap and one-click video deepfake with only a single image",
         "language": "Python",
-        "stars_total": 102958,
-        "forks_total": 14935,
-        "stars_period": 2940,
-        "description_ko": "이미지 한 장만으로 실시간 얼굴 교체와 원클릭 영상 딥페이크를 만들 수 있는 프로젝트입니다."
+        "stars_total": 103214,
+        "forks_total": 14965,
+        "stars_period": 2978,
+        "description_ko": "실시간 얼굴 교체와 이미지 한 장만으로 원클릭 영상 딥페이크를 만드는 프로젝트입니다."
+      },
+      {
+        "repo": "Leonxlnx/cinetic",
+        "url": "https://github.com/Leonxlnx/cinetic",
+        "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+        "language": "TypeScript",
+        "stars_total": 15725,
+        "forks_total": 1010,
+        "stars_period": 6968,
+        "description_ko": "코드로 시네마틱 런치 영상과 모션 디자인을 만들며, 코딩 에이전트가 연출합니다."
+      },
+      {
+        "repo": "google/GNM",
+        "url": "https://github.com/google/GNM",
+        "description": "An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+        "language": "Python",
+        "stars_total": 11365,
+        "forks_total": 1048,
+        "stars_period": 5340,
+        "description_ko": "파라메트릭 인체 모델과 인식 스택으로 이루어진 오픈 생태계이며, 첫 번째 구성 요소는 GNM Head입니다."
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "stars_total": 175703,
+        "forks_total": 18180,
+        "stars_period": 8272,
+        "description_ko": "여러 플랫폼에서 전문적인 UI/UX를 만들 때 디자인 관련 지식을 제공하는 AI 스킬입니다."
       },
       {
         "repo": "mlflow/mlflow",
         "url": "https://github.com/mlflow/mlflow",
         "description": "The open source AI engineering platform for agents, LLMs, and ML models. MLflow enables teams of all sizes to debug, evaluate, monitor, and optimize production-quality AI applications while controlling costs and managing access to models and data.",
         "language": "Python",
-        "stars_total": 30759,
-        "forks_total": 6874,
-        "stars_period": 1320,
-        "description_ko": "에이전트, LLM, ML 모델을 위한 오픈소스 AI 엔지니어링 플랫폼으로, 팀이 AI 애플리케이션을 디버깅·평가·모니터링·최적화하고 비용과 모델·데이터 접근을 관리하도록 돕습니다."
+        "stars_total": 30849,
+        "forks_total": 6871,
+        "stars_period": 1426,
+        "description_ko": "에이전트, LLM, ML 모델을 위한 오픈소스 AI 엔지니어링 플랫폼입니다. 팀이 프로덕션 수준의 AI 애플리케이션을 디버깅, 평가, 모니터링, 최적화할 수 있도록 돕고, 비용 관리와 모델·데이터 접근 권한 관리 기능도 제공합니다."
+      },
+      {
+        "repo": "fastrepl/anarlog",
+        "url": "https://github.com/fastrepl/anarlog",
+        "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+        "language": "Rust",
+        "stars_total": 15328,
+        "forks_total": 1115,
+        "stars_period": 2923,
+        "description_ko": "회의 내용을 개인적으로 기록하는 오픈소스 로컬 우선 AI 메모장입니다. 봇을 참여시키지 않고, 로컬 SQLite를 사용하며, BYOK 방식을 지원합니다. Granola의 Rust/GPUI 기반 대안입니다."
       }
     ]
   }

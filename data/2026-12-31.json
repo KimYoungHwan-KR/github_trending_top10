@@ -1,108 +1,108 @@
 {
   "date": "2026-12-31",
-  "captured_at": "2026-12-31T08:50:14+09:00",
+  "captured_at": "2027-01-01T05:40:39+09:00",
   "source": "https://github.com/trending",
   "lists": {
     "daily": [
-      {
-        "repo": "cursor/plugins",
-        "url": "https://github.com/cursor/plugins",
-        "description": "Cursor plugin specification and official plugins",
-        "language": "TypeScript",
-        "stars_total": 32598,
-        "forks_total": 3444,
-        "stars_period": 2631,
-        "description_ko": "Cursor 플러그인의 사양과 공식 플러그인들을 담은 저장소입니다."
-      },
       {
         "repo": "0x0funky/agent-sprite-forge",
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars_total": 14731,
-        "forks_total": 1188,
-        "stars_period": 2252,
-        "description_ko": "요청을 2D 게임 아트로 바꿔주는 에이전트 스킬로, 캐릭터, 동작, 맵은 물론 브라우저에서 바로 플레이할 수 있는 게임 전체도 만들어 줍니다."
+        "stars_total": 15844,
+        "forks_total": 1286,
+        "stars_period": 1251,
+        "description_ko": "캐릭터, 동작, 맵 같은 2D 게임 아트를 요청으로부터 만들어 주는 에이전트 스킬이며, 브라우저에서 플레이할 수 있는 게임 전체도 만들 수 있습니다."
       },
       {
         "repo": "mattpocock/skills",
         "url": "https://github.com/mattpocock/skills",
         "description": "Skills for Real Engineers. Straight from my .agents directory.",
         "language": "Shell",
-        "stars_total": 362348,
-        "forks_total": 30638,
-        "stars_period": 1703,
+        "stars_total": 363487,
+        "forks_total": 30736,
+        "stars_period": 1482,
         "description_ko": "실무 엔지니어를 위한 스킬 모음으로, 저자의 .agents 디렉터리에서 가져온 것입니다."
       },
       {
-        "repo": "OpenBMB/VoxCPM",
-        "url": "https://github.com/OpenBMB/VoxCPM",
-        "description": "VoxCPM2: Tokenizer-Free TTS for Multilingual Speech Generation, Creative Voice Design, and True-to-Life Cloning",
-        "language": "Python",
-        "stars_total": 46668,
-        "forks_total": 5282,
-        "stars_period": 487,
-        "description_ko": "다국어 음성 생성, 창의적인 목소리 디자인, 실제에 가까운 음성 복제를 지원하는 토크나이저 없는 TTS 모델 VoxCPM2입니다."
-      },
-      {
-        "repo": "pbakaus/impeccable",
-        "url": "https://github.com/pbakaus/impeccable",
-        "description": "The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
-        "language": "Rust",
-        "stars_total": 133970,
-        "forks_total": 8202,
-        "stars_period": 1077,
-        "description_ko": "코딩 에이전트를 위한 디자인 어휘 모음으로, polish·bolder로 방향을 조정하고, critique·audit으로 검토하며, 출시 전에 AI가 만든 허술한 디자인을 걸러냅니다."
-      },
-      {
-        "repo": "BitterSecurity/Decepticon",
-        "url": "https://github.com/BitterSecurity/Decepticon",
-        "description": "Autonomous Hacking Agent for Red Team",
-        "language": "Python",
-        "stars_total": 32034,
-        "forks_total": 5634,
-        "stars_period": 2028,
-        "description_ko": "레드팀을 위해 스스로 동작하는 해킹 에이전트입니다."
-      },
-      {
-        "repo": "infiniflow/ragflow",
-        "url": "https://github.com/infiniflow/ragflow",
-        "description": "RAGFlow is an agent-native database: a Retrieval-Augmented Generation (RAG) engine that grew into context infrastructure.",
-        "language": "Go",
-        "stars_total": 97194,
-        "forks_total": 11915,
-        "stars_period": 626,
-        "description_ko": "에이전트 중심의 데이터베이스로, 검색 증강 생성(RAG) 엔진에서 발전해 컨텍스트 인프라 역할을 하는 프로젝트입니다."
-      },
-      {
-        "repo": "thisnick/agent-wechat",
-        "url": "https://github.com/thisnick/agent-wechat",
-        "description": "Paused. Updates: thisnick.me/updates",
-        "language": "HTML",
-        "stars_total": 5774,
-        "forks_total": 2331,
-        "stars_period": 978,
-        "description_ko": "현재 중단된 상태이며, 업데이트는 thisnick.me/updates에서 확인할 수 있습니다."
-      },
-      {
-        "repo": "coreyhaines31/marketingskills",
-        "url": "https://github.com/coreyhaines31/marketingskills",
-        "description": "Marketing skills for Claude Code and AI agents. CRO, copywriting, SEO, analytics, and growth engineering.",
-        "language": "JavaScript",
-        "stars_total": 69903,
-        "forks_total": 10481,
-        "stars_period": 409,
-        "description_ko": "Claude Code와 AI 에이전트를 위한 마케팅 기술 모음으로, CRO, 카피라이팅, SEO, 분석, 성장 엔지니어링을 다룹니다."
+        "repo": "KeygraphHQ/shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "stars_total": 55936,
+        "forks_total": 6605,
+        "stars_period": 178,
+        "description_ko": "웹 애플리케이션과 API를 대상으로 하는 AI 모의 해킹 도구입니다. 소스 코드를 분석해 공격 경로를 찾아내고, 실제 익스플로잇을 실행해 취약점을 운영 환경에 배포되기 전에 입증합니다."
       },
       {
         "repo": "opendatalab/MinerU",
         "url": "https://github.com/opendatalab/MinerU",
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "stars_total": 89685,
-        "forks_total": 7227,
-        "stars_period": 487,
-        "description_ko": "PDF나 Office 문서 같은 복잡한 문서를 LLM이 읽기 좋은 마크다운이나 JSON으로 변환해 에이전트 워크플로에 활용하도록 돕습니다."
+        "stars_total": 90473,
+        "forks_total": 7267,
+        "stars_period": 971,
+        "description_ko": "PDF나 Office 문서 같은 복잡한 문서를 LLM이 활용할 수 있는 마크다운이나 JSON 형식으로 변환해 에이전트 워크플로에 쓸 수 있게 해 줍니다."
+      },
+      {
+        "repo": "soxoj/maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "stars_total": 42841,
+        "forks_total": 3571,
+        "stars_period": 134,
+        "description_ko": "사용자명을 기준으로 30,000개 웹사이트에서 특정 人물의 정보를 수집해 프로필 자료(dossier)를 만들어 주는 도구입니다."
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "stars_total": 227247,
+        "forks_total": 11846,
+        "stars_period": 1192,
+        "description_ko": "웹 데이터를 AI 에이전트가 활용할 수 있도록 연결해 주는 지식 인프라입니다. 에이전트를 웹과 자체 자료 라이브러리인 Alexandria에 연결해 더 똑똑하게 만드는 것을 목표로 합니다."
+      },
+      {
+        "repo": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "stars_total": 9398,
+        "forks_total": 681,
+        "stars_period": 430,
+        "description_ko": "AI에게 원하는 것을 말하면 영상, 모션 그래픽, 3D, 게임을 만들어 주는 렌더링 엔진입니다. TypeScript와 Solid, Three.js로 작성되었으며, 사용자의 GPU에서 렌더링하고 macOS, Linux, Windows를 지원합니다."
+      },
+      {
+        "repo": "hatchet-dev/hatchet",
+        "url": "https://github.com/hatchet-dev/hatchet",
+        "description": "🪓 An orchestration engine for background tasks, AI agents, and durable workflows",
+        "language": "Go",
+        "stars_total": 8709,
+        "forks_total": 594,
+        "stars_period": 22,
+        "description_ko": "백그라운드 작업, AI 에이전트, 내구성 있는 워크플로를 조율하는 오케스트레이션 엔진입니다."
+      },
+      {
+        "repo": "bytedance/deer-flow",
+        "url": "https://github.com/bytedance/deer-flow",
+        "description": "An open-source long-horizon SuperAgent harness that researches, codes, and creates. With the help of sandboxes, memories, tools, skill, subagents and message gateway, it handles different levels of tasks that could take minutes to hours.",
+        "language": "Python",
+        "stars_total": 88201,
+        "forks_total": 12640,
+        "stars_period": 403,
+        "description_ko": "리서치, 코딩, 콘텐츠 제작 등 몇 분에서 몇 시간이 걸리는 장기 작업을 처리하는 오픈소스 SuperAgent 하네스입니다. 샌드박스, 메모리, 도구, 스킬, 서브에이전트, 메시지 게이트웨이를 활용합니다."
+      },
+      {
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "language": "Rust",
+        "stars_total": 7609,
+        "forks_total": 545,
+        "stars_period": 1777,
+        "description_ko": "UEFI 프리드라이버 단계에서 동작하는 Rust 기반 NVIDIA GPU 잠금 해제 도구입니다. Windows, Linux, 하킨토시 등 EFI로 부팅 가능한 시스템에서 사용되며, RTX 20/30/40 및 GTX 16 시리즈 대부분에서 검증되었다고 설명합니다."
       }
     ],
     "weekly": [
@@ -111,100 +111,100 @@
         "url": "https://github.com/Thysrael/Horizon",
         "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
         "language": "Python",
-        "stars_total": 24559,
-        "forks_total": 3162,
-        "stars_period": 7285,
-        "description_ko": "개인용 AI 뉴스 레이더로, 불필요한 정보는 줄이고 중요한 소식만 골라 보여줍니다."
+        "stars_total": 24925,
+        "forks_total": 3198,
+        "stars_period": 8288,
+        "description_ko": "AI를 활용해 나만을 위한 뉴스 레이더를 만들어 주는 프로젝트입니다. 불필요한 정보는 줄이고 중요한 소식만 골라 보여줍니다."
       },
       {
         "repo": "0x0funky/agent-sprite-forge",
         "url": "https://github.com/0x0funky/agent-sprite-forge",
         "description": "Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
         "language": "Python",
-        "stars_total": 14731,
-        "forks_total": 1188,
-        "stars_period": 5225,
-        "description_ko": "요청을 2D 게임 아트로 바꿔주는 에이전트 스킬로, 캐릭터, 동작, 맵은 물론 브라우저에서 바로 플레이할 수 있는 게임 전체도 만들어 줍니다."
+        "stars_total": 15844,
+        "forks_total": 1286,
+        "stars_period": 7338,
+        "description_ko": "캐릭터, 동작, 맵 같은 2D 게임 아트를 요청으로부터 만들어 주는 에이전트 스킬이며, 브라우저에서 플레이할 수 있는 게임 전체도 만들 수 있습니다."
       },
       {
         "repo": "kalil0321/reverse-api-engineer",
         "url": "https://github.com/kalil0321/reverse-api-engineer",
         "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
         "language": "Python",
-        "stars_total": 16080,
-        "forks_total": 1491,
-        "stars_period": 8120,
-        "description_ko": "웹사이트를 역공학해서 타입이 지정된 API 클라이언트로 바꿔주는 도구입니다. Claude Code, Codex, Cursor, OpenCode와 함께 쓸 수 있습니다."
-      },
-      {
-        "repo": "NVIDIA/NOCA",
-        "url": "https://github.com/NVIDIA/NOCA",
-        "description": "NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
-        "language": "Python",
-        "stars_total": 14958,
-        "forks_total": 1362,
-        "stars_period": 7007,
-        "description_ko": "NVIDIA의 오픈 컴퓨터 에이전트로, 격리된 원격 머신에서 데스크톱, 브라우저, 터미널 작업을 수행하는 컴퓨터 사용 에이전트이자 CLI입니다."
-      },
-      {
-        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
-        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
-        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
-        "language": "Python",
-        "stars_total": 176616,
-        "forks_total": 18249,
-        "stars_period": 8920,
-        "description_ko": "여러 플랫폼에서 전문적인 UI/UX를 만들 수 있도록 디자인 지식을 제공하는 AI 스킬입니다."
-      },
-      {
-        "repo": "Panniantong/Agent-Reach",
-        "url": "https://github.com/Panniantong/Agent-Reach",
-        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
-        "language": "Python",
-        "stars_total": 131234,
-        "forks_total": 11767,
-        "stars_period": 6938,
-        "description_ko": "AI 에이전트가 인터넷 전체를 보고 검색할 수 있게 해주는 도구입니다. 하나의 CLI로 트위터, 레딧, 유튜브, 깃허브, 빌리빌리, 샤오홍슈를 API 비용 없이 읽고 검색할 수 있습니다."
+        "stars_total": 17138,
+        "forks_total": 1580,
+        "stars_period": 7506,
+        "description_ko": "웹사이트를 분석해서 타입이 지정된 API 클라이언트로 바꿔주는 도구입니다. Claude Code, Codex, Cursor, OpenCode 등과 함께 사용할 수 있습니다."
       },
       {
         "repo": "opendatalab/MinerU",
         "url": "https://github.com/opendatalab/MinerU",
         "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
         "language": "Python",
-        "stars_total": 89685,
-        "forks_total": 7227,
-        "stars_period": 3455,
-        "description_ko": "PDF나 Office 문서 같은 복잡한 문서를 LLM이 읽기 좋은 마크다운이나 JSON으로 변환해 에이전트 워크플로에 활용하도록 돕습니다."
+        "stars_total": 90473,
+        "forks_total": 7267,
+        "stars_period": 3770,
+        "description_ko": "PDF나 Office 문서 같은 복잡한 문서를 LLM이 활용할 수 있는 마크다운이나 JSON 형식으로 변환해 에이전트 워크플로에 쓸 수 있게 해 줍니다."
       },
       {
-        "repo": "sergebulaev/linkedin-skills",
-        "url": "https://github.com/sergebulaev/linkedin-skills",
-        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "repo": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
         "language": "Python",
-        "stars_total": 9605,
-        "forks_total": 1230,
-        "stars_period": 2594,
-        "description_ko": "LinkedIn용 Claude 스킬 12개로, 사람이 쓴 것 같은 게시물 작성, 눈에 띄는 댓글 작성, 피드 분석, 게시 주기 설계를 터미널에서 도와줍니다."
+        "stars_total": 131735,
+        "forks_total": 11820,
+        "stars_period": 8092,
+        "description_ko": "AI 에이전트가 인터넷 전체를 볼 수 있게 해주는 도구입니다. Twitter, Reddit, YouTube, GitHub 등 여러 사이트를 하나의 CLI로 읽고 검색할 수 있으며 API 비용이 들지 않습니다."
       },
       {
-        "repo": "hacksider/Deep-Live-Cam",
-        "url": "https://github.com/hacksider/Deep-Live-Cam",
-        "description": "real time face swap and one-click video deepfake with only a single image",
+        "repo": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
         "language": "Python",
-        "stars_total": 103545,
-        "forks_total": 14990,
-        "stars_period": 2906,
-        "description_ko": "사진 한 장만으로 실시간 얼굴 교체와 원클릭 영상 딥페이크를 만들 수 있는 프로젝트입니다."
+        "stars_total": 33073,
+        "forks_total": 5829,
+        "stars_period": 8483,
+        "description_ko": "레드팀을 위한 자율 해킹 에이전트입니다."
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "stars_total": 177283,
+        "forks_total": 18303,
+        "stars_period": 8594,
+        "description_ko": "여러 플랫폼에서 전문적인 UI/UX를 만들 수 있도록 디자인 지식을 제공하는 AI 스킬입니다."
       },
       {
         "repo": "anhao/ai-pose-gallery-zh",
         "url": "https://github.com/anhao/ai-pose-gallery-zh",
         "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
         "language": "TypeScript",
-        "stars_total": 13370,
-        "forks_total": 3393,
-        "stars_period": 2195,
-        "description_ko": "1,000개의 오리지널 캐릭터 설정 시트, 포즈(깊이), 의상, 초상화 갤러리를 갖춘 AI 캐릭터 참조 작업 도구이며, 여러 AI 이미지 생성 모델과 ComfyUI를 지원하는 오픈소스 플러그인입니다."
+        "stars_total": 13700,
+        "forks_total": 3442,
+        "stars_period": 2377,
+        "description_ko": "1,000개의 캐릭터 레퍼런스 시트, 포즈, 의상, 초상화 이미지를 모아 둔 오픈소스 AI 캐릭터 작업 도구이자 ComfyUI 플러그인입니다. 여러 AI 이미지 생성 모델과 연동해 사용할 수 있습니다."
+      },
+      {
+        "repo": "sergebulaev/linkedin-skills",
+        "url": "https://github.com/sergebulaev/linkedin-skills",
+        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "stars_total": 9761,
+        "forks_total": 1242,
+        "stars_period": 2790,
+        "description_ko": "LinkedIn 게시물 작성, 댓글 작성, 피드 분석, 게시 주기 설계를 돕는 Claude Code 및 Codex용 스킬 12개를 제공하는 프로젝트입니다. 터미널에서 사람이 쓴 것 같은 자연스러운 글을 만드는 데 쓰입니다."
+      },
+      {
+        "repo": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "stars_total": 9398,
+        "forks_total": 681,
+        "stars_period": 2202,
+        "description_ko": "AI에게 원하는 것을 말하면 영상, 모션 그래픽, 3D, 게임을 만들어 주는 렌더링 엔진입니다. TypeScript와 Solid, Three.js로 작성되었으며, 사용자의 GPU에서 렌더링하고 macOS, Linux, Windows를 지원합니다."
       }
     ]
   }

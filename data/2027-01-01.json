@@ -1,0 +1,211 @@
+{
+  "date": "2027-01-01",
+  "captured_at": "2027-01-02T05:59:38+09:00",
+  "source": "https://github.com/trending",
+  "lists": {
+    "daily": [
+      {
+        "repo": "physicsdolphin/nv-uefi-unlocker",
+        "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+        "description": "UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Booter -> general-purpose arbitrary-PLM-attack falcgen-payload. Verified on most RTX 20 30 40 & GTX 16 Series.",
+        "language": "Rust",
+        "stars_total": 9295,
+        "forks_total": 631,
+        "stars_period": 1568,
+        "description_ko": "UEFI 단계에서 동작하는 NVIDIA GPU 잠금 해제 도구로, Windows·Linux·Hackintosh 등 EFI 부팅이 가능한 시스템에서 일부 GPU 기능(SS, rebar, GPC/TPC 등)을 풀어주는 것을 목표로 합니다. RTX 20·30·40 시리즈와 GTX 16 시리즈 대부분에서 검증되었다고 설명합니다."
+      },
+      {
+        "repo": "mattpocock/skills",
+        "url": "https://github.com/mattpocock/skills",
+        "description": "Skills for Real Engineers. Straight from my .agents directory.",
+        "language": "Shell",
+        "stars_total": 364607,
+        "forks_total": 30832,
+        "stars_period": 1052,
+        "description_ko": "제작자의 .agents 디렉터리에서 가져온, 실무 엔지니어를 위한 스킬(기능) 모음입니다."
+      },
+      {
+        "repo": "firecrawl/firecrawl",
+        "url": "https://github.com/firecrawl/firecrawl",
+        "description": "Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+        "language": "TypeScript",
+        "stars_total": 228208,
+        "forks_total": 11916,
+        "stars_period": 912,
+        "description_ko": "에이전트가 웹과 방대한 지식 라이브러리(Alexandria)에 연결되도록 돕는, 에이전트의 지식 기반 인프라입니다."
+      },
+      {
+        "repo": "t8y2/motty",
+        "url": "https://github.com/t8y2/motty",
+        "description": "SSH, SFTP, port forwarding, VNC/RDP, AI assistant and MCP in one native window — Go desktop app on Viva, no webview. Also runs in a browser via Docker.",
+        "language": "Go",
+        "stars_total": 6852,
+        "forks_total": 623,
+        "stars_period": 160,
+        "description_ko": "SSH, SFTP, 포트 포워딩, VNC/RDP, AI 어시스턴트, MCP를 하나의 네이티브 창에서 제공하는 Go 기반 데스크톱 앱이며, Docker로 브라우저에서도 실행할 수 있습니다."
+      },
+      {
+        "repo": "AlexsJones/llmfit",
+        "url": "https://github.com/AlexsJones/llmfit",
+        "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+        "language": "Rust",
+        "stars_total": 42418,
+        "forks_total": 2809,
+        "stars_period": 37,
+        "description_ko": "수백 개의 모델과 제공자 중에서 사용자의 하드웨어에서 실행 가능한 모델을 한 명령어로 찾아주는 도구입니다."
+      },
+      {
+        "repo": "OpenBMB/MiniCPM-o",
+        "url": "https://github.com/OpenBMB/MiniCPM-o",
+        "description": "See, listen, and speak while thinking and acting.",
+        "language": "Python",
+        "stars_total": 28328,
+        "forks_total": 2228,
+        "stars_period": 365,
+        "description_ko": "보고, 듣고, 말하면서 생각하고 행동할 수 있는 AI 모델 프로젝트입니다."
+      },
+      {
+        "repo": "KeygraphHQ/shannon",
+        "url": "https://github.com/KeygraphHQ/shannon",
+        "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+        "language": "TypeScript",
+        "stars_total": 56387,
+        "forks_total": 6648,
+        "stars_period": 450,
+        "description_ko": "웹 애플리케이션과 API를 대상으로 하는 AI 모의 해킹 도구입니다. 소스 코드를 분석해 공격 경로를 찾고, 실제 공격을 실행해 취약점을 실제로 입증합니다."
+      },
+      {
+        "repo": "soxoj/maigret",
+        "url": "https://github.com/soxoj/maigret",
+        "description": "🕵️‍♂️ Collect a dossier on a person by username from 30K websites",
+        "language": "Python",
+        "stars_total": 43633,
+        "forks_total": 3624,
+        "stars_period": 683,
+        "description_ko": "사용자명으로 30,000여 개 웹사이트에서 특정 사람의 정보를 모아 프로필을 만들어 주는 도구입니다."
+      },
+      {
+        "repo": "google/osv-scanner",
+        "url": "https://github.com/google/osv-scanner",
+        "description": "Vulnerability scanner written in Go which uses the data provided by https://osv.dev",
+        "language": "Go",
+        "stars_total": 12566,
+        "forks_total": 974,
+        "stars_period": 160,
+        "description_ko": "osv.dev의 데이터를 이용해 소프트웨어의 취약점을 검사하는 Go 언어로 작성된 스캐너입니다."
+      },
+      {
+        "repo": "LadybirdBrowser/ladybird",
+        "url": "https://github.com/LadybirdBrowser/ladybird",
+        "description": "Truly independent web browser",
+        "language": "Rust",
+        "stars_total": 73563,
+        "forks_total": 3563,
+        "stars_period": 168,
+        "description_ko": "완전히 독립적으로 개발되는 웹 브라우저 프로젝트입니다."
+      }
+    ],
+    "weekly": [
+      {
+        "repo": "0x0funky/agent-sprite-forge",
+        "url": "https://github.com/0x0funky/agent-sprite-forge",
+        "description": "Agent skills that make 2D game assets: pixel art characters, spritesheets, character animation, tilemaps, effects and whole games you can play in the browser. An AI sprite generator for Claude Code, Codex, Grok and Antigravity, with export to Godot, Unity and Tiled.",
+        "language": "Python",
+        "stars_total": 16636,
+        "forks_total": 1347,
+        "stars_period": 8531,
+        "description_ko": "Claude Code, Codex 같은 AI 에이전트에서 2D 캐릭터, 스프라이트시트, 애니메이션, 타일맵 등 게임 에셋을 만들고 브라우저에서 플레이할 수 있는 게임까지 제작하도록 돕는 스킬 모음입니다. Godot, Unity, Tiled로 내보내기도 지원합니다."
+      },
+      {
+        "repo": "Thysrael/Horizon",
+        "url": "https://github.com/Thysrael/Horizon",
+        "description": "📡 Your personal AI news radar. Less noise, more signal. | 用 AI 构建你专属的新闻雷达",
+        "language": "Python",
+        "stars_total": 25244,
+        "forks_total": 3236,
+        "stars_period": 8402,
+        "description_ko": "개인 맞춤형 AI 뉴스 레이더입니다. 불필요한 소식은 줄이고 꼭 필요한 정보만 골라 전해 줍니다."
+      },
+      {
+        "repo": "opendatalab/MinerU",
+        "url": "https://github.com/opendatalab/MinerU",
+        "description": "Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+        "language": "Python",
+        "stars_total": 90979,
+        "forks_total": 7305,
+        "stars_period": 4706,
+        "description_ko": "PDF나 Office 문서 같은 복잡한 문서를 LLM이 바로 쓸 수 있는 마크다운이나 JSON으로 변환해 주는 도구입니다. 에이전트 워크플로에 활용할 수 있습니다."
+      },
+      {
+        "repo": "kalil0321/reverse-api-engineer",
+        "url": "https://github.com/kalil0321/reverse-api-engineer",
+        "description": "Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+        "language": "Python",
+        "stars_total": 18221,
+        "forks_total": 1673,
+        "stars_period": 7424,
+        "description_ko": "웹사이트를 역공학하여 타입이 지정된 API 클라이언트로 만들어 주는 도구입니다. Claude Code, Codex, Cursor, OpenCode와 함께 사용할 수 있습니다."
+      },
+      {
+        "repo": "BitterSecurity/Decepticon",
+        "url": "https://github.com/BitterSecurity/Decepticon",
+        "description": "Autonomous Hacking Agent for Red Team",
+        "language": "Python",
+        "stars_total": 34012,
+        "forks_total": 6026,
+        "stars_period": 9499,
+        "description_ko": "레드팀 작업을 위한 자율형 해킹 에이전트 프로젝트입니다."
+      },
+      {
+        "repo": "Panniantong/Agent-Reach",
+        "url": "https://github.com/Panniantong/Agent-Reach",
+        "description": "Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+        "language": "Python",
+        "stars_total": 132149,
+        "forks_total": 11865,
+        "stars_period": 8475,
+        "description_ko": "AI 에이전트가 트위터, 레딧, 유튜브, 깃허브, 빌리빌리, 샤오홍슈 등 인터넷 전체를 읽고 검색할 수 있게 해주는 하나의 CLI 도구입니다. API 요금 없이 사용할 수 있습니다."
+      },
+      {
+        "repo": "anhao/ai-pose-gallery-zh",
+        "url": "https://github.com/anhao/ai-pose-gallery-zh",
+        "description": "Open-source AI Character Reference Workbench & ComfyUI Plugin — 4-in-1 gallery with 1,000 Original Character Sheets (3-view + outfit breakdown), Pose (Depth), Costume & Portrait + GPT Image, Gemini, Qwen, Doubao, PixAI & ComfyUI Studio (中文 / EN / ไทย)",
+        "language": "TypeScript",
+        "stars_total": 13990,
+        "forks_total": 3493,
+        "stars_period": 2643,
+        "description_ko": "AI 캐릭터 레퍼런스 작업대이자 ComfyUI 플러그인으로, 캐릭터 시트, 포즈, 의상, 초상화 갤러리와 여러 이미지 생성 모델 연동 기능을 제공합니다."
+      },
+      {
+        "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+        "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+        "description": "An AI skill that provides design intelligence for building professional UI/UX across multiple platforms.",
+        "language": "Python",
+        "stars_total": 177900,
+        "forks_total": 18362,
+        "stars_period": 8164,
+        "description_ko": "여러 플랫폼에서 전문적인 UI/UX를 만들 때 디자인 지식을 제공하는 AI 스킬입니다."
+      },
+      {
+        "repo": "shinyobjectz/raea",
+        "url": "https://github.com/shinyobjectz/raea",
+        "description": "Render Anything Engine: tell your AI what to make. Videos, motion graphics, 3D and games in TypeScript, with Solid and Three.js, rendered on your own GPU. macOS, Linux and Windows.",
+        "language": "TypeScript",
+        "stars_total": 10240,
+        "forks_total": 724,
+        "stars_period": 2488,
+        "description_ko": "AI에게 만들고 싶은 것을 말하면 영상, 모션 그래픽, 3D, 게임을 TypeScript, Solid, Three.js로 만들어 내 GPU에서 렌더링하는 엔진입니다. macOS, Linux, Windows를 지원합니다."
+      },
+      {
+        "repo": "sergebulaev/linkedin-skills",
+        "url": "https://github.com/sergebulaev/linkedin-skills",
+        "description": "Claude skills for LinkedIn. 12 Claude Code and Codex skills that write human-sounding LinkedIn posts, craft comments that get noticed, analyze your feed, and build a publishing cadence, all from your terminal. Content engineering by Creative Content Crafts. MIT.",
+        "language": "Python",
+        "stars_total": 9941,
+        "forks_total": 1245,
+        "stars_period": 2947,
+        "description_ko": "링크드인 글과 댓글 작성, 피드 분석, 게시 주기 설계를 도와주는 Claude 및 Codex 스킬 12개를 모은 도구입니다. 터미널에서 사용하며 MIT 라이선스입니다."
+      }
+    ]
+  }
+}
